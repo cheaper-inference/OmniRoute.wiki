@@ -1,3 +1,5 @@
+> 🌍 [View in other languages](Languages)
+
 
 # OmniRoute — Deployment Guide on VM with Cloudflare
 

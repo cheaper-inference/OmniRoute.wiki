@@ -1,3 +1,5 @@
+> 🌍 [View in other languages](Languages)
+
 
 # Compression Rules Format
 

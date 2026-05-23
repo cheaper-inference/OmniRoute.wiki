@@ -1,4 +1,5 @@
 ### [🏠 Home](Home)
+### [🌍 Languages (40+)](Languages)
 
 ---
 

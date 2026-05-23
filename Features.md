@@ -1,3 +1,5 @@
+> 🌍 [View in other languages](Languages)
+
 
 # OmniRoute — Dashboard Features Gallery
 
