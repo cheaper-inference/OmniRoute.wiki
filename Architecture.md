@@ -14,7 +14,7 @@ It provides a single OpenAI-compatible endpoint (`/v1/*`) and routes traffic acr
 
 Core capabilities:
 
-- OpenAI-compatible API surface for CLI/tools (177 providers, 38 executors)
+- OpenAI-compatible API surface for CLI/tools (226 providers, 38 executors)
 - Request/response translation across provider formats
 - Model combo fallback (multi-model sequence)
 - Structured combo steps (`provider + model + connection`) with runtime ordering by `compositeTiers`
@@ -55,7 +55,7 @@ Core capabilities:
 - Compliance audit logging with opt-out per API key
 - Eval framework for LLM quality assurance
 - Health dashboard with real-time provider circuit breaker status
-- MCP Server (37 tools) with 3 transports (stdio/SSE/Streamable HTTP)
+- MCP Server (87 tools) with 3 transports (stdio/SSE/Streamable HTTP)
 - A2A Server (JSON-RPC 2.0 + SSE) with skills and task lifecycle
 - Memory system (extraction, injection, retrieval, summarization)
 - Skills system (registry, executor, sandbox, built-in skills)
@@ -339,7 +339,7 @@ relying on a static combo definition. It powers the `auto/*` model prefix family
 
 Key capabilities:
 
-- **14 routing strategies** (priority, weighted, fill-first, round-robin, P2C, random,
+- **15 routing strategies** (priority, weighted, fill-first, round-robin, P2C, random,
   least-used, cost-optimized, strict-random, **auto**, lkgp, context-optimized,
   context-relay, plus a fallback path) — auto is the headline addition in v3.8.0.
 - **9-factor scoring**: cost, latency p95, success rate, quota headroom, lockout

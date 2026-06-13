@@ -7,7 +7,7 @@
 > Regenerate with: `npm run gen:provider-reference`
 > **Last generated:** 2026-05-17
 
-Total providers: **177**. See category breakdown below.
+Total providers: **226**. See category breakdown below.
 
 ## Categories
 

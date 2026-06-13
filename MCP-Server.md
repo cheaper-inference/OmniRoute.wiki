@@ -3,11 +3,11 @@
 
 # OmniRoute MCP Server Documentation
 
-> Model Context Protocol server with 37 tools across routing, cache, compression, memory, skills, and proxy operations.
+> Model Context Protocol server with 87 tools across routing, cache, compression, memory, skills, and proxy operations.
 >
 > Source of truth: `open-sse/mcp-server/schemas/tools.ts` (30 tools) + `open-sse/mcp-server/tools/memoryTools.ts` (3 tools) + `open-sse/mcp-server/tools/skillTools.ts` (4 tools). Tool registration and scope wiring lives in `open-sse/mcp-server/server.ts`.
 
-![MCP tool inventory (37 tools by category)](../diagrams/exported/mcp-tools-37.svg)
+![MCP tool inventory (87 tools by category)](../diagrams/exported/mcp-tools-37.svg)
 
 > Source: [diagrams/mcp-tools-37.mmd](../diagrams/mcp-tools-37.mmd)
 
@@ -174,7 +174,7 @@ Defined in `open-sse/mcp-server/tools/skillTools.ts`. Backed by `src/lib/skills/
 
 ## Related Frameworks (v3.8.0)
 
-The MCP tool inventory above (37 tools = 30 base + 3 memory + 4 skills) is intentionally
+The MCP tool inventory above (87 tools = 30 base + 3 memory + 4 skills) is intentionally
 scoped to runtime routing/cache/compression/memory/skills/proxy operations. Two adjacent
 frameworks ship alongside the MCP server in v3.8.0 and are documented separately:
 

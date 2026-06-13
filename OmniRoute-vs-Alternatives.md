@@ -13,10 +13,10 @@ Objective feature comparison vs popular open-source AI routers.
 | **Providers**                                      |          **207+**          |      ~100      |        ~50        |     ~30     |
 | **Self-hostable**                                  |             ✅             |       ✅       |        ❌         |   ⚠ paid    |
 | **OAuth providers (Claude, Codex, Copilot, etc.)** |          **15+**           |    partial     |        ❌         |     ❌      |
-| **Auto-fallback combos**                           |     **14 strategies**      | priority-based |    tier-based     |  weighted   |
+| **Auto-fallback combos**                           |     **15 strategies**      | priority-based |    tier-based     |  weighted   |
 | **Tier 1/2/3 fallback (subscription→cheap→free)**  |          ✅ + UI           |     manual     |        n/a        |   manual    |
 | **Token compression**                              | RTK (47 filters) + Caveman |      none      |       none        |    none     |
-| **Built-in MCP server**                            |   ✅ 37 tools, 13 scopes   |       ❌       |        ❌         |     ❌      |
+| **Built-in MCP server**                            |   ✅ 87 tools, 13 scopes   |       ❌       |        ❌         |     ❌      |
 | **A2A protocol**                                   |        ✅ 5 skills         |       ❌       |        ❌         |     ❌      |
 | **Memory (FTS5 + vector)**                         |             ✅             |       ❌       |        ❌         |     ❌      |
 | **Guardrails (PII, injection, vision)**            |             ✅             |    partial     |        ❌         |   ✅ paid   |
