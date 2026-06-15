@@ -16,7 +16,7 @@ Objective feature comparison vs popular open-source AI routers.
 | **Auto-fallback combos**                           |     **15 strategies**      | priority-based |    tier-based     |  weighted   |
 | **Tier 1/2/3 fallback (subscription→cheap→free)**  |          ✅ + UI           |     manual     |        n/a        |   manual    |
 | **Token compression**                              | RTK (47 filters) + Caveman |      none      |       none        |    none     |
-| **Built-in MCP server**                            |   ✅ 87 tools, 13 scopes   |       ❌       |        ❌         |     ❌      |
+| **Built-in MCP server**                            |   ✅ 87 tools, 30 scopes   |       ❌       |        ❌         |     ❌      |
 | **A2A protocol**                                   |        ✅ 5 skills         |       ❌       |        ❌         |     ❌      |
 | **Memory (FTS5 + vector)**                         |             ✅             |       ❌       |        ❌         |     ❌      |
 | **Guardrails (PII, injection, vision)**            |             ✅             |    partial     |        ❌         |   ✅ paid   |
@@ -28,7 +28,7 @@ Objective feature comparison vs popular open-source AI routers.
 | **CLI with system tray (no Electron)**             |             ✅             |       ❌       |        n/a        |     n/a     |
 | **CLI machine-ID auto-auth**                       |             ✅             |       ❌       |        n/a        |     n/a     |
 | **Dashboard**                                      |         Next.js 16         |     basic      |    proprietary    | proprietary |
-| **i18n**                                           |      **40+ locales**       |       ❌       |        ❌         |      ⚠      |
+| **i18n**                                           |      **42+ locales**       |       ❌       |        ❌         |      ⚠      |
 | **Public agent skills (SKILL.md)**                 |           ✅ 10            |       ❌       |        ❌         |     ❌      |
 | **Tunnel support (Cloudflared, Tailscale, Ngrok)** |             ✅             |       ❌       |        n/a        |     n/a     |
 | **License**                                        |            MIT             |      MIT       |    proprietary    | proprietary |
