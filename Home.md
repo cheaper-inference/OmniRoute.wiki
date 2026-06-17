@@ -1,6 +1,6 @@
 # 🚀 OmniRoute — The Free AI Gateway
 
-**Never stop coding. Connect every AI tool to 226 providers — 50+ free — through one endpoint.**
+**Never stop coding. Connect every AI tool to 227 providers — 50+ free — through one endpoint.**
 
 Plug Claude Code, Codex, Cursor, Cline, Copilot & Antigravity into FREE Claude / GPT / Gemini. Auto-fallback.
 
@@ -12,7 +12,7 @@ Plug Claude Code, Codex, Cursor, Cline, Copilot & Antigravity into FREE Claude /
 
 | Feature | Description |
 |---------|-------------|
-| **226 AI Providers** | OpenAI, Anthropic, Gemini, DeepSeek, Groq, xAI, Mistral, and many more |
+| **227 AI Providers** | OpenAI, Anthropic, Gemini, DeepSeek, Groq, xAI, Mistral, and many more |
 | **50+ Free Tiers** | OAuth + free-tier providers for zero-cost AI access |
 | **15 Routing Strategies** | Priority, weighted, round-robin, cost-optimized, context-relay, and more |
 | **Token Compression** | RTK + Caveman engines save 15–95% tokens automatically |
@@ -42,7 +42,7 @@ Use the **sidebar** to navigate through all documentation sections:
 - **[Features](Features)** — All features explained
 - **[Architecture](Architecture)** — System design and internals
 - **[API Reference](API-Reference)** — REST API documentation
-- **[Providers](Provider-Reference)** — All 226 supported providers
+- **[Providers](Provider-Reference)** — All 227 supported providers
 - **[Combos & Routing](Auto-Combo)** — Routing strategies
 - **[Compression](Compression-Guide)** — Token compression pipeline
 - **[MCP Server](MCP-Server)** — MCP tools and transports
