@@ -14,7 +14,7 @@ Plug Claude Code, Codex, Cursor, Cline, Copilot & Antigravity into FREE Claude /
 |---------|-------------|
 | **237 AI Providers** | OpenAI, Anthropic, Gemini, DeepSeek, Groq, xAI, Mistral, and many more |
 | **50+ Free Tiers** | OAuth + free-tier providers for zero-cost AI access |
-| **17 Routing Strategies** | Priority, weighted, round-robin, cost-optimized, context-relay, and more |
+| **18 Routing Strategies** | Priority, weighted, round-robin, cost-optimized, context-relay, and more |
 | **Token Compression** | RTK + Caveman engines save 15–95% tokens automatically |
 | **MCP Server** | 87 tools with stdio/SSE/Streamable HTTP transports |
 | **A2A Protocol** | JSON-RPC 2.0 agent-to-agent communication |
