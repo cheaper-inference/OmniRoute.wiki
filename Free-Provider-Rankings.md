@@ -15,7 +15,7 @@
 OmniRoute aggregates 160+ providers, many of which expose a **free tier** (no-auth,
 free-tier OAuth, or free-tier API key — see the
 [Free Tiers Guide](../getting-started/FREE-TIERS-GUIDE.md) and the full
-[Free Tiers directory](../reference/FREE_TIERS.md)). The catch: free providers vary
+[Free Tiers directory](Free-Tiers)). The catch: free providers vary
 wildly in model quality. A no-auth provider serving a frontier model is far more useful
 than one serving a small legacy model.
 
@@ -242,7 +242,7 @@ provider that ships at least one strong free model.
 
 - [Free Tiers Guide](../getting-started/FREE-TIERS-GUIDE.md) — how to connect free
   providers, no credit card required.
-- [Free Tiers directory](../reference/FREE_TIERS.md) — full catalog of free providers
+- [Free Tiers directory](Free-Tiers) — full catalog of free providers
   and their limits.
 - [Auto-Combo](../routing/AUTO-COMBO.md) — the 9-factor routing engine that consumes the
   same Arena ELO task-fitness data.
