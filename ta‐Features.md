@@ -2,7 +2,7 @@
 
 # OmniRoute — Dashboard Features Gallery (தமிழ்)
 
-🌐 **Languages:** 🇺🇸 [English](../../../../docs/FEATURES.md) · 🇸🇦 [ar](../../ar/docs/FEATURES.md) · 🇧🇬 [bg](../../bg/docs/FEATURES.md) · 🇧🇩 [bn](../../bn/docs/FEATURES.md) · 🇨🇿 [cs](../../cs/docs/FEATURES.md) · 🇩🇰 [da](../../da/docs/FEATURES.md) · 🇩🇪 [de](../../de/docs/FEATURES.md) · 🇪🇸 [es](../../es/docs/FEATURES.md) · 🇮🇷 [fa](../../fa/docs/FEATURES.md) · 🇫🇮 [fi](../../fi/docs/FEATURES.md) · 🇫🇷 [fr](../../fr/docs/FEATURES.md) · 🇮🇳 [gu](../../gu/docs/FEATURES.md) · 🇮🇱 [he](../../he/docs/FEATURES.md) · 🇮🇳 [hi](../../hi/docs/FEATURES.md) · 🇭🇺 [hu](../../hu/docs/FEATURES.md) · 🇮🇩 [id](../../id/docs/FEATURES.md) · 🇮🇹 [it](../../it/docs/FEATURES.md) · 🇯🇵 [ja](../../ja/docs/FEATURES.md) · 🇰🇷 [ko](../../ko/docs/FEATURES.md) · 🇮🇳 [mr](../../mr/docs/FEATURES.md) · 🇲🇾 [ms](../../ms/docs/FEATURES.md) · 🇳🇱 [nl](../../nl/docs/FEATURES.md) · 🇳🇴 [no](../../no/docs/FEATURES.md) · 🇵🇭 [phi](../../phi/docs/FEATURES.md) · 🇵🇱 [pl](../../pl/docs/FEATURES.md) · 🇵🇹 [pt](../../pt/docs/FEATURES.md) · 🇧🇷 [pt-BR](../../pt-BR/docs/FEATURES.md) · 🇷🇴 [ro](../../ro/docs/FEATURES.md) · 🇷🇺 [ru](../../ru/docs/FEATURES.md) · 🇸🇰 [sk](../../sk/docs/FEATURES.md) · 🇸🇪 [sv](../../sv/docs/FEATURES.md) · 🇰🇪 [sw](../../sw/docs/FEATURES.md) · 🇮🇳 [ta](../../ta/docs/FEATURES.md) · 🇮🇳 [te](../../te/docs/FEATURES.md) · 🇹🇭 [th](../../th/docs/FEATURES.md) · 🇹🇷 [tr](../../tr/docs/FEATURES.md) · 🇺🇦 [uk-UA](../../uk-UA/docs/FEATURES.md) · 🇵🇰 [ur](../../ur/docs/FEATURES.md) · 🇻🇳 [vi](../../vi/docs/FEATURES.md) · 🇨🇳 [zh-CN](../../zh-CN/docs/FEATURES.md)
+🌐 **Languages:** 🇺🇸 [English](ta‐Features) · 🇸🇦 [ar](ta‐Features) · 🇧🇬 [bg](ta‐Features) · 🇧🇩 [bn](ta‐Features) · 🇨🇿 [cs](ta‐Features) · 🇩🇰 [da](ta‐Features) · 🇩🇪 [de](ta‐Features) · 🇪🇸 [es](ta‐Features) · 🇮🇷 [fa](ta‐Features) · 🇫🇮 [fi](ta‐Features) · 🇫🇷 [fr](ta‐Features) · 🇮🇳 [gu](ta‐Features) · 🇮🇱 [he](ta‐Features) · 🇮🇳 [hi](ta‐Features) · 🇭🇺 [hu](ta‐Features) · 🇮🇩 [id](ta‐Features) · 🇮🇹 [it](ta‐Features) · 🇯🇵 [ja](ta‐Features) · 🇰🇷 [ko](ta‐Features) · 🇮🇳 [mr](ta‐Features) · 🇲🇾 [ms](ta‐Features) · 🇳🇱 [nl](ta‐Features) · 🇳🇴 [no](ta‐Features) · 🇵🇭 [phi](ta‐Features) · 🇵🇱 [pl](ta‐Features) · 🇵🇹 [pt](ta‐Features) · 🇧🇷 [pt-BR](ta‐Features) · 🇷🇴 [ro](ta‐Features) · 🇷🇺 [ru](ta‐Features) · 🇸🇰 [sk](ta‐Features) · 🇸🇪 [sv](ta‐Features) · 🇰🇪 [sw](ta‐Features) · 🇮🇳 [ta](ta‐Features) · 🇮🇳 [te](ta‐Features) · 🇹🇭 [th](ta‐Features) · 🇹🇷 [tr](ta‐Features) · 🇺🇦 [uk-UA](ta‐Features) · 🇵🇰 [ur](ta‐Features) · 🇻🇳 [vi](ta‐Features) · 🇨🇳 [zh-CN](ta‐Features)
 
 ---
 
@@ -214,7 +214,7 @@ Key features:
 - Hardened Electron build packaging — symlinked `node_modules` in the standalone bundle is detected and rejected before packaging, preventing runtime dependency on the build machine (v2.5.5+)
 - **Graceful shutdown** — Electron `before-quit` shuts down Next.js cleanly, preventing SQLite WAL database locks (v3.6.2+)
 
-📖 See [`electron/README.md`](../electron/README.md) for full documentation.
+📖 See [`electron/README.md`](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/ta/docs/electron/README.md) for full documentation.
 
 ---
 

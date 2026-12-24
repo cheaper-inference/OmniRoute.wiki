@@ -14,7 +14,7 @@
 
 OmniRoute aggregates 160+ providers, many of which expose a **free tier** (no-auth,
 free-tier OAuth, or free-tier API key — see the
-[Free Tiers Guide](../getting-started/FREE-TIERS-GUIDE.md) and the full
+[Free Tiers Guide](Free-Tiers-Guide) and the full
 [Free Tiers directory](Free-Tiers)). The catch: free providers vary
 wildly in model quality. A no-auth provider serving a frontier model is far more useful
 than one serving a small legacy model.
@@ -170,7 +170,7 @@ The sync runs **on by default**:
   running and the rankings simply show the last good data (or an empty state).
 
 Two environment variables control it (documented in
-[`docs/reference/ENVIRONMENT.md`](../reference/ENVIRONMENT.md)):
+[`docs/reference/ENVIRONMENT.md`](Environment)):
 
 | Variable                  | Default       | Purpose                                         |
 | ------------------------- | ------------- | ----------------------------------------------- |
@@ -226,7 +226,7 @@ provider that ships at least one strong free model.
    providers, start with the top-ranked ones for your category.
 3. **Check the Type badge.** `NOAUTH` providers are the fastest to connect (no
    credentials). `OAUTH` / `APIKEY` free tiers need a quick sign-up but often expose
-   stronger models. See [Free Tiers Guide](../getting-started/FREE-TIERS-GUIDE.md) for
+   stronger models. See [Free Tiers Guide](Free-Tiers-Guide) for
    connection steps.
 4. **Connect several and let Auto-Combo decide.** The same Arena ELO data that powers
    this page also feeds the **task-fitness factor** of the Auto-Combo scoring engine
@@ -234,17 +234,17 @@ provider that ships at least one strong free model.
    `user_override → arena_elo → models_dev_tier → static table`). So after you connect
    the top free providers, routing with `model: "auto"` (e.g. `auto/coding`) will
    automatically prefer the higher-quality free models per request. See
-   [Auto-Combo](../routing/AUTO-COMBO.md) for the full 9-factor scoring.
+   [Auto-Combo](Auto-Combo) for the full 9-factor scoring.
 
 ---
 
 ## Related Documentation
 
-- [Free Tiers Guide](../getting-started/FREE-TIERS-GUIDE.md) — how to connect free
+- [Free Tiers Guide](Free-Tiers-Guide) — how to connect free
   providers, no credit card required.
 - [Free Tiers directory](Free-Tiers) — full catalog of free providers
   and their limits.
-- [Auto-Combo](../routing/AUTO-COMBO.md) — the 9-factor routing engine that consumes the
+- [Auto-Combo](Auto-Combo) — the 9-factor routing engine that consumes the
   same Arena ELO task-fitness data.
-- [Environment variables](../reference/ENVIRONMENT.md) — `ARENA_ELO_SYNC_ENABLED` /
+- [Environment variables](Environment) — `ARENA_ELO_SYNC_ENABLED` /
   `ARENA_ELO_SYNC_INTERVAL` reference.

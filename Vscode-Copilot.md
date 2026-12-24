@@ -59,7 +59,7 @@ changing the server-wide setting for your other clients. On a reference instance
 
 If you would rather fix it server-wide for _every_ client, set the
 `MODELS_CATALOG_PREFIX_MODE` feature flag to `alias` in the dashboard. See
-[API_REFERENCE → prefix](../reference/API_REFERENCE.md#model-id-prefixes-prefix) for the
+[API_REFERENCE → prefix](API-Reference#model-id-prefixes-prefix) for the
 query parameter and the warning about `canonical`.
 
 ### It hides models that cannot chat
@@ -113,7 +113,7 @@ npm start
 
 Without an embed-enabled build the page refuses to frame, the extension detects that from the
 response headers and falls back to the external browser — nothing breaks, and it says so once.
-See [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) and issue
+See [`ENVIRONMENT.md`](Environment) and issue
 [#10273](https://github.com/diegosouzapw/OmniRoute/issues/10273).
 
 ---
@@ -123,7 +123,7 @@ See [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) and issue
 **`OmniRoute: Configure Coding CLI`** drives the `omniroute` CLI to write ready-to-use profiles
 for Codex CLI, Claude Code, Cline, Continue, Cursor, Aider, OpenCode, Goose, Crush, Qwen Code,
 Kilo and Roo — the same configs described in
-[`CLI-INTEGRATIONS.md`](CLI-INTEGRATIONS.md). The API key is handed to the CLI through the
+[`CLI-INTEGRATIONS.md`](CLI-Integrations). The API key is handed to the CLI through the
 `OMNIROUTE_API_KEY` environment variable, never on the command line.
 
 ---
@@ -143,7 +143,7 @@ Kilo and Roo — the same configs described in
 
 ## See also
 
-- [`CLI-INTEGRATIONS.md`](CLI-INTEGRATIONS.md) — every other coding tool
-- [`REMOTE-MODE.md`](REMOTE-MODE.md) — driving a remote OmniRoute
-- [`../reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) — the `/v1/models` contract
+- [`CLI-INTEGRATIONS.md`](CLI-Integrations) — every other coding tool
+- [`REMOTE-MODE.md`](Remote-Mode) — driving a remote OmniRoute
+- [`../reference/API_REFERENCE.md`](API-Reference) — the `/v1/models` contract
 - [`docs/CATALOG.md`](https://github.com/diegosouzapw/OmniCopilot/blob/main/docs/CATALOG.md) — the extension's own catalog notes

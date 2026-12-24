@@ -45,7 +45,7 @@ Code.
 ## Prerequisites
 
 - An AgentRouter account and API key. New signups get free credits via the affiliate
-  link in the project [README](../README.md).
+  link in the project [README](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/README.md).
 - OmniRoute running with the `ENABLE_CC_COMPATIBLE_PROVIDER` feature flag enabled
   (see below).
 
@@ -170,8 +170,8 @@ and the feature flag is enabled.
 
 ## See also
 
-- [`docs/PROVIDERS.md`](./PROVIDERS.md) — Other provider integration notes
-- [`docs/reference/FREE_TIERS.md`](./reference/FREE_TIERS.md) — Free-tier provider
+- [`docs/PROVIDERS.md`](Providers) — Other provider integration notes
+- [`docs/reference/FREE_TIERS.md`](Free-Tiers) — Free-tier provider
   catalog
 - [`open-sse/services/claudeCodeCompatible.ts`](../open-sse/services/claudeCodeCompatible.ts)
   — Wire image implementation

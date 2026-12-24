@@ -5,7 +5,7 @@
 
 > **For Users**: Looking for quick fixes? See the [Quick Reference](#quick-reference) below.
 
-🌐 **Languages:** 🇺🇸 [English](./TROUBLESHOOTING.md) | 🇧🇷 [Português (Brasil)](../i18n/pt-BR/docs/guides/TROUBLESHOOTING.md) | 🇪🇸 [Español](../i18n/es/docs/guides/TROUBLESHOOTING.md) | 🇫🇷 [Français](../i18n/fr/docs/guides/TROUBLESHOOTING.md) | 🇮🇹 [Italiano](../i18n/it/docs/guides/TROUBLESHOOTING.md) | 🇷🇺 [Русский](../i18n/ru/docs/guides/TROUBLESHOOTING.md) | 🇨🇳 [中文 (简体)](../i18n/zh-CN/docs/guides/TROUBLESHOOTING.md) | 🇩🇪 [Deutsch](../i18n/de/docs/guides/TROUBLESHOOTING.md) | 🇮🇳 [हिन्दी](../i18n/in/docs/guides/TROUBLESHOOTING.md) | 🇹🇭 [ไทย](../i18n/th/docs/guides/TROUBLESHOOTING.md) | 🇺🇦 [Українська](../i18n/uk-UA/docs/guides/TROUBLESHOOTING.md) | 🇸🇦 [العربية](../i18n/ar/docs/guides/TROUBLESHOOTING.md) | 🇯🇵 [日本語](../i18n/ja/docs/guides/TROUBLESHOOTING.md) | 🇻🇳 [Tiếng Việt](../i18n/vi/docs/guides/TROUBLESHOOTING.md) | 🇧🇬 [Български](../i18n/bg/docs/guides/TROUBLESHOOTING.md) | 🇩🇰 [Dansk](../i18n/da/docs/guides/TROUBLESHOOTING.md) | 🇫🇮 [Suomi](../i18n/fi/docs/guides/TROUBLESHOOTING.md) | 🇮🇱 [עברית](../i18n/he/docs/guides/TROUBLESHOOTING.md) | 🇭🇺 [Magyar](../i18n/hu/docs/guides/TROUBLESHOOTING.md) | 🇮🇩 [Bahasa Indonesia](../i18n/id/docs/guides/TROUBLESHOOTING.md) | 🇰🇷 [한국어](../i18n/ko/docs/guides/TROUBLESHOOTING.md) | 🇲🇾 [Bahasa Melayu](../i18n/ms/docs/guides/TROUBLESHOOTING.md) | 🇳🇱 [Nederlands](../i18n/nl/docs/guides/TROUBLESHOOTING.md) | 🇳🇴 [Norsk](../i18n/no/docs/guides/TROUBLESHOOTING.md) | 🇵🇹 [Português (Portugal)](../i18n/pt/docs/guides/TROUBLESHOOTING.md) | 🇷🇴 [Română](../i18n/ro/docs/guides/TROUBLESHOOTING.md) | 🇵🇱 [Polski](../i18n/pl/docs/guides/TROUBLESHOOTING.md) | 🇸🇰 [Slovenčina](../i18n/sk/docs/guides/TROUBLESHOOTING.md) | 🇸🇪 [Svenska](../i18n/sv/docs/guides/TROUBLESHOOTING.md) | 🇵🇭 [Filipino](../i18n/phi/docs/guides/TROUBLESHOOTING.md) | 🇨🇿 [Čeština](../i18n/cs/docs/guides/TROUBLESHOOTING.md)
+🌐 **Languages:** 🇺🇸 [English](Troubleshooting) | 🇧🇷 [Português (Brasil)](Troubleshooting) | 🇪🇸 [Español](Troubleshooting) | 🇫🇷 [Français](Troubleshooting) | 🇮🇹 [Italiano](Troubleshooting) | 🇷🇺 [Русский](Troubleshooting) | 🇨🇳 [中文 (简体)](Troubleshooting) | 🇩🇪 [Deutsch](Troubleshooting) | 🇮🇳 [हिन्दी](Troubleshooting) | 🇹🇭 [ไทย](Troubleshooting) | 🇺🇦 [Українська](Troubleshooting) | 🇸🇦 [العربية](Troubleshooting) | 🇯🇵 [日本語](Troubleshooting) | 🇻🇳 [Tiếng Việt](Troubleshooting) | 🇧🇬 [Български](Troubleshooting) | 🇩🇰 [Dansk](Troubleshooting) | 🇫🇮 [Suomi](Troubleshooting) | 🇮🇱 [עברית](Troubleshooting) | 🇭🇺 [Magyar](Troubleshooting) | 🇮🇩 [Bahasa Indonesia](Troubleshooting) | 🇰🇷 [한국어](Troubleshooting) | 🇲🇾 [Bahasa Melayu](Troubleshooting) | 🇳🇱 [Nederlands](Troubleshooting) | 🇳🇴 [Norsk](Troubleshooting) | 🇵🇹 [Português (Portugal)](Troubleshooting) | 🇷🇴 [Română](Troubleshooting) | 🇵🇱 [Polski](Troubleshooting) | 🇸🇰 [Slovenčina](Troubleshooting) | 🇸🇪 [Svenska](Troubleshooting) | 🇵🇭 [Filipino](Troubleshooting) | 🇨🇿 [Čeština](Troubleshooting)
 
 Common problems and solutions for OmniRoute.
 
@@ -171,7 +171,7 @@ To gain isolation, delete the old connection from Dashboard → Providers and re
 via any of the three import flows.
 
 For full details and step-by-step instructions for adding two Kiro accounts side by side,
-see [`docs/guides/KIRO_SETUP.md`](../guides/KIRO_SETUP.md).
+see [`docs/guides/KIRO_SETUP.md`](Kiro-Setup).
 
 ---
 
@@ -495,7 +495,7 @@ Issues specific to the v3.8.0 release and their current workarounds. If a fix la
 ## Still Stuck?
 
 - **GitHub Issues**: [github.com/diegosouzapw/OmniRoute/issues](https://github.com/diegosouzapw/OmniRoute/issues)
-- **Architecture**: See [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) for internal details
-- **API Reference**: See [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) for all endpoints
+- **Architecture**: See [`docs/architecture/ARCHITECTURE.md`](Architecture) for internal details
+- **API Reference**: See [`docs/reference/API_REFERENCE.md`](API-Reference) for all endpoints
 - **Health Dashboard**: Check **Dashboard → Health** for real-time system status
 - **Translator**: Use **Dashboard → Translator** to debug format issues

@@ -186,7 +186,7 @@ Use `auto/smart` when you want the best quality and are okay with occasional exp
 
 ### "Can I force a specific provider?"
 
-Yes! Use a combo with `priority` strategy instead of `auto`. See the [Technical Reference](../routing/AUTO-COMBO.md) for details.
+Yes! Use a combo with `priority` strategy instead of `auto`. See the [Technical Reference](Auto-Combo) for details.
 
 ### "How is this different from round-robin?"
 
@@ -196,16 +196,16 @@ Round-robin cycles through providers in order. Auto-combo **scores each provider
 
 ## What's Next?
 
-- **[Connect a Provider](./PROVIDERS-GUIDE.md)** — Add your first AI provider
-- **[Free Tiers Guide](./FREE-TIERS-GUIDE.md)** — Get free AI with no credit card
-- **[Troubleshooting](./TROUBLESHOOTING.md)** — Fix common issues
-- **[Technical Reference](../routing/AUTO-COMBO.md)** — Deep dive into the scoring algorithm
+- **[Connect a Provider](Providers-Guide)** — Add your first AI provider
+- **[Free Tiers Guide](Free-Tiers-Guide)** — Get free AI with no credit card
+- **[Troubleshooting](Troubleshooting)** — Fix common issues
+- **[Technical Reference](Auto-Combo)** — Deep dive into the scoring algorithm
 
 ---
 
 ## Learn More
 
-For developers and contributors, see the [Auto-Combo Technical Reference](../routing/AUTO-COMBO.md) for:
+For developers and contributors, see the [Auto-Combo Technical Reference](Auto-Combo) for:
 - Full 12-factor scoring algorithm
 - Mode pack weight tables
 - Implementation file paths

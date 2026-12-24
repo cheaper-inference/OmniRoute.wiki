@@ -2,7 +2,7 @@
 
 # Contributing to OmniRoute (Українська)
 
-🌐 **Languages:** 🇺🇸 [English](../../../CONTRIBUTING.md) · 🇸🇦 [ar](../ar/CONTRIBUTING.md) · 🇧🇬 [bg](../bg/CONTRIBUTING.md) · 🇧🇩 [bn](../bn/CONTRIBUTING.md) · 🇨🇿 [cs](../cs/CONTRIBUTING.md) · 🇩🇰 [da](../da/CONTRIBUTING.md) · 🇩🇪 [de](../de/CONTRIBUTING.md) · 🇪🇸 [es](../es/CONTRIBUTING.md) · 🇮🇷 [fa](../fa/CONTRIBUTING.md) · 🇫🇮 [fi](../fi/CONTRIBUTING.md) · 🇫🇷 [fr](../fr/CONTRIBUTING.md) · 🇮🇳 [gu](../gu/CONTRIBUTING.md) · 🇮🇱 [he](../he/CONTRIBUTING.md) · 🇮🇳 [hi](../hi/CONTRIBUTING.md) · 🇭🇺 [hu](../hu/CONTRIBUTING.md) · 🇮🇩 [id](../id/CONTRIBUTING.md) · 🇮🇹 [it](../it/CONTRIBUTING.md) · 🇯🇵 [ja](../ja/CONTRIBUTING.md) · 🇰🇷 [ko](../ko/CONTRIBUTING.md) · 🇮🇳 [mr](../mr/CONTRIBUTING.md) · 🇲🇾 [ms](../ms/CONTRIBUTING.md) · 🇳🇱 [nl](../nl/CONTRIBUTING.md) · 🇳🇴 [no](../no/CONTRIBUTING.md) · 🇵🇭 [phi](../phi/CONTRIBUTING.md) · 🇵🇱 [pl](../pl/CONTRIBUTING.md) · 🇵🇹 [pt](../pt/CONTRIBUTING.md) · 🇧🇷 [pt-BR](../pt-BR/CONTRIBUTING.md) · 🇷🇴 [ro](../ro/CONTRIBUTING.md) · 🇷🇺 [ru](../ru/CONTRIBUTING.md) · 🇸🇰 [sk](../sk/CONTRIBUTING.md) · 🇸🇪 [sv](../sv/CONTRIBUTING.md) · 🇰🇪 [sw](../sw/CONTRIBUTING.md) · 🇮🇳 [ta](../ta/CONTRIBUTING.md) · 🇮🇳 [te](../te/CONTRIBUTING.md) · 🇹🇭 [th](../th/CONTRIBUTING.md) · 🇹🇷 [tr](../tr/CONTRIBUTING.md) · 🇺🇦 [uk-UA](../uk-UA/CONTRIBUTING.md) · 🇵🇰 [ur](../ur/CONTRIBUTING.md) · 🇻🇳 [vi](../vi/CONTRIBUTING.md) · 🇨🇳 [zh-CN](../zh-CN/CONTRIBUTING.md)
+🌐 **Languages:** 🇺🇸 [English](https://github.com/cheaper-inference/OmniRoute/blob/main/CONTRIBUTING.md) · 🇸🇦 [ar](uk-UA‐Contributing) · 🇧🇬 [bg](uk-UA‐Contributing) · 🇧🇩 [bn](uk-UA‐Contributing) · 🇨🇿 [cs](uk-UA‐Contributing) · 🇩🇰 [da](uk-UA‐Contributing) · 🇩🇪 [de](uk-UA‐Contributing) · 🇪🇸 [es](uk-UA‐Contributing) · 🇮🇷 [fa](uk-UA‐Contributing) · 🇫🇮 [fi](uk-UA‐Contributing) · 🇫🇷 [fr](uk-UA‐Contributing) · 🇮🇳 [gu](uk-UA‐Contributing) · 🇮🇱 [he](uk-UA‐Contributing) · 🇮🇳 [hi](uk-UA‐Contributing) · 🇭🇺 [hu](uk-UA‐Contributing) · 🇮🇩 [id](uk-UA‐Contributing) · 🇮🇹 [it](uk-UA‐Contributing) · 🇯🇵 [ja](uk-UA‐Contributing) · 🇰🇷 [ko](uk-UA‐Contributing) · 🇮🇳 [mr](uk-UA‐Contributing) · 🇲🇾 [ms](uk-UA‐Contributing) · 🇳🇱 [nl](uk-UA‐Contributing) · 🇳🇴 [no](uk-UA‐Contributing) · 🇵🇭 [phi](uk-UA‐Contributing) · 🇵🇱 [pl](uk-UA‐Contributing) · 🇵🇹 [pt](uk-UA‐Contributing) · 🇧🇷 [pt-BR](uk-UA‐Contributing) · 🇷🇴 [ro](uk-UA‐Contributing) · 🇷🇺 [ru](uk-UA‐Contributing) · 🇸🇰 [sk](uk-UA‐Contributing) · 🇸🇪 [sv](uk-UA‐Contributing) · 🇰🇪 [sw](uk-UA‐Contributing) · 🇮🇳 [ta](uk-UA‐Contributing) · 🇮🇳 [te](uk-UA‐Contributing) · 🇹🇭 [th](uk-UA‐Contributing) · 🇹🇷 [tr](uk-UA‐Contributing) · 🇺🇦 [uk-UA](uk-UA‐Contributing) · 🇵🇰 [ur](uk-UA‐Contributing) · 🇻🇳 [vi](uk-UA‐Contributing) · 🇨🇳 [zh-CN](uk-UA‐Contributing)
 
 ---
 
@@ -307,7 +307,7 @@ Releases are managed via the `/generate-release` workflow. When a new GitHub Rel
 
 ## Getting Help
 
-- **Architecture**: See [`docs/architecture/ARCHITECTURE.md`](docs/architecture/ARCHITECTURE.md)
-- **API Reference**: See [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
+- **Architecture**: See [`docs/architecture/ARCHITECTURE.md`](uk-UA‐Architecture)
+- **API Reference**: See [`docs/reference/API_REFERENCE.md`](uk-UA‐API-Reference)
 - **Issues**: [github.com/diegosouzapw/OmniRoute/issues](https://github.com/diegosouzapw/OmniRoute/issues)
 - **ADRs**: See `docs/adr/` for architectural decision records

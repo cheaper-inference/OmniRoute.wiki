@@ -7,7 +7,7 @@ Traffic Inspector is OmniRoute's built-in HTTPS traffic debugger — a Charles P
 
 **Dashboard location:** `/dashboard/tools/traffic-inspector`
 **Sidebar group:** Tools (after AgentBridge)
-**See also:** [`AGENTBRIDGE.md`](./AGENTBRIDGE.md) — AgentBridge is capture mode 1.
+**See also:** [`AGENTBRIDGE.md`](Agentbridge) — AgentBridge is capture mode 1.
 
 ---
 

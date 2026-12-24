@@ -441,7 +441,7 @@ Create a `~/.omniroute/dashboard.json`:
 
 - Run `sqlite3 ~/.omniroute/storage.sqlite "PRAGMA integrity_check;"`
 - If "ok" — false alarm, the health check is being too strict
-- If anything else — **stop OmniRoute** and follow the [disaster recovery guide](./DATABASE_GUIDE.md#disaster-recovery)
+- If anything else — **stop OmniRoute** and follow the [disaster recovery guide](Database-Guide#disaster-recovery)
 
 ### "Memory heap pressure is critical"
 
@@ -460,9 +460,9 @@ node --expose-gc -e "global.gc(); console.log(process.memoryUsage())"
 
 ## See Also
 
-- [USAGE_QUOTA_GUIDE.md](../features/USAGE_QUOTA_GUIDE.md) — usage & cost tracking
-- [DATABASE_GUIDE.md](./DATABASE_GUIDE.md) — DB schema + health
-- [PROXY_GUIDE.md](./PROXY_GUIDE.md) — proxy health (separate cache)
-- [ARCHITECTURE.md](../architecture/ARCHITECTURE.md) — system architecture
-- [RESILIENCE_GUIDE.md](../architecture/RESILIENCE_GUIDE.md) — circuit breaker details
+- [USAGE_QUOTA_GUIDE.md](Usage-Quota-Guide) — usage & cost tracking
+- [DATABASE_GUIDE.md](Database-Guide) — DB schema + health
+- [PROXY_GUIDE.md](Proxy-Guide) — proxy health (separate cache)
+- [ARCHITECTURE.md](Architecture) — system architecture
+- [RESILIENCE_GUIDE.md](Resilience-Guide) — circuit breaker details
 - Source: `src/lib/monitoring/` (4 files, 2121 LOC)

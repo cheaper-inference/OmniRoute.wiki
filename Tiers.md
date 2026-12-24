@@ -65,7 +65,7 @@ Dashboard → **Tiers** → assign your providers. Defaults (from `tierDefaults.
 sensible; edit when you have specific subscriptions to prioritize or providers to exclude.
 
 Auto-Combo's 9-factor scoring also considers tier. See
-[`docs/routing/AUTO-COMBO.md`](../routing/AUTO-COMBO.md).
+[`docs/routing/AUTO-COMBO.md`](Auto-Combo).
 
 ## Telemetry
 

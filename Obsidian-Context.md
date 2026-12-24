@@ -148,7 +148,7 @@ Read tools require `read:obsidian`; write tools require `write:obsidian`. Enforc
 is identical to Notion — handled by `withScopeEnforcement()` in
 `open-sse/mcp-server/server.ts`, gated on `OMNIROUTE_MCP_ENFORCE_SCOPES=true`, with
 allowed scopes sourced from `OMNIROUTE_MCP_SCOPES` or the API key's scope context. See
-[MCP-SERVER.md](./MCP-SERVER.md).
+[MCP-SERVER.md](MCP-Server).
 
 ## Endpoints
 
@@ -182,7 +182,7 @@ allowed scopes sourced from `OMNIROUTE_MCP_SCOPES` or the API key's scope contex
 
 ## Related
 
-- [MCP Server](./MCP-SERVER.md) — transports, scope enforcement, full tool inventory.
-- [Notion Context Source](./NOTION_CONTEXT.md) — the other built-in context source.
-- [Memory System](./MEMORY.md) — persistent conversational memory (complementary
+- [MCP Server](MCP-Server) — transports, scope enforcement, full tool inventory.
+- [Notion Context Source](Notion-Context) — the other built-in context source.
+- [Memory System](Memory) — persistent conversational memory (complementary
   context layer, injected automatically rather than tool-fetched).

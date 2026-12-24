@@ -128,7 +128,7 @@ This helper is **only** for credentials that are:
 1. Distributed publicly by the upstream provider (CLI binary, browser bundle, official docs).
 2. Documented or strongly implied to be non-confidential (PKCE-protected, Firebase Web key, similar).
 
-For everything else — operator-issued tokens, per-tenant secrets, your own OAuth app's client_secret, encryption keys, JWT secrets, database passwords — use **env vars only** (`process.env.FOO`, `||` fallback to empty / explicit error). These belong in `.env` and the [encrypted credentials store](./COMPLIANCE.md), not in source.
+For everything else — operator-issued tokens, per-tenant secrets, your own OAuth app's client_secret, encryption keys, JWT secrets, database passwords — use **env vars only** (`process.env.FOO`, `||` fallback to empty / explicit error). These belong in `.env` and the [encrypted credentials store](Compliance), not in source.
 
 ## References
 

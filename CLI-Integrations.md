@@ -18,16 +18,16 @@ without writing any config at all.
 For the one-time, hand-written base setup of the two richest integrations, see the
 per-tool deep dives:
 
-- [Claude Code configuration](./CLAUDE-CODE-CONFIGURATION.md)
-- [Codex CLI configuration](./CODEX-CLI-CONFIGURATION.md)
-- [Remote Mode](./REMOTE-MODE.md) — drive a remote OmniRoute (VPS / Tailnet) from your laptop
+- [Claude Code configuration](Claude-Code-Configuration)
+- [Codex CLI configuration](Codex-CLI-Configuration)
+- [Remote Mode](Remote-Mode) — drive a remote OmniRoute (VPS / Tailnet) from your laptop
 
 ---
 
 ## Master table
 
 Every command honours the **active context** (set with `omniroute connect`, see
-[Remote Mode](./REMOTE-MODE.md)) or explicit `--remote <url> --api-key <key>` flags.
+[Remote Mode](Remote-Mode)) or explicit `--remote <url> --api-key <key>` flags.
 "Local vs remote" below means: with no flags it targets `http://localhost:20128`;
 with `--remote` (or an active remote context) it fetches the catalog from that
 server and writes the config locally.
@@ -144,7 +144,7 @@ omniroute setup-opencode              # ← same
 omniroute launch                      # ← Claude Code against the remote
 ```
 
-See [Remote Mode](./REMOTE-MODE.md) for contexts, scopes, and token management.
+See [Remote Mode](Remote-Mode) for contexts, scopes, and token management.
 
 ---
 
@@ -198,8 +198,8 @@ outdated), `--apply` (install without prompting), `--changelog`, `--no-backup`,
 
 ## See also
 
-- [Claude Code configuration](./CLAUDE-CODE-CONFIGURATION.md) — the deeper Claude Code guide
-- [Codex CLI configuration](./CODEX-CLI-CONFIGURATION.md) — the one-time `[model_providers.omniroute]` base setup
-- [Remote Mode](./REMOTE-MODE.md) — contexts, scoped access tokens, driving a remote server
-- [CLI Tools reference](../reference/CLI-TOOLS.md) — the full catalog of supported tools + dashboard pages
-- [Setup Guide](./SETUP_GUIDE.md) — install methods and first-run onboarding
+- [Claude Code configuration](Claude-Code-Configuration) — the deeper Claude Code guide
+- [Codex CLI configuration](Codex-CLI-Configuration) — the one-time `[model_providers.omniroute]` base setup
+- [Remote Mode](Remote-Mode) — contexts, scoped access tokens, driving a remote server
+- [CLI Tools reference](CLI-Tools) — the full catalog of supported tools + dashboard pages
+- [Setup Guide](Setup-Guide) — install methods and first-run onboarding

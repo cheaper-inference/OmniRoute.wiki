@@ -2,7 +2,7 @@
 
 # ARCHITECTURE (Português (Brasil))
 
-🌐 **Languages:** 🇺🇸 [English](../../../../architecture/ARCHITECTURE.md) · 🇸🇦 [ar](../../../ar/docs/architecture/ARCHITECTURE.md) · 🇦🇿 [az](../../../az/docs/architecture/ARCHITECTURE.md) · 🇧🇬 [bg](../../../bg/docs/architecture/ARCHITECTURE.md) · 🇧🇩 [bn](../../../bn/docs/architecture/ARCHITECTURE.md) · 🇨🇿 [cs](../../../cs/docs/architecture/ARCHITECTURE.md) · 🇩🇰 [da](../../../da/docs/architecture/ARCHITECTURE.md) · 🇩🇪 [de](../../../de/docs/architecture/ARCHITECTURE.md) · 🇪🇸 [es](../../../es/docs/architecture/ARCHITECTURE.md) · 🇮🇷 [fa](../../../fa/docs/architecture/ARCHITECTURE.md) · 🇫🇮 [fi](../../../fi/docs/architecture/ARCHITECTURE.md) · 🇫🇷 [fr](../../../fr/docs/architecture/ARCHITECTURE.md) · 🇮🇳 [gu](../../../gu/docs/architecture/ARCHITECTURE.md) · 🇮🇱 [he](../../../he/docs/architecture/ARCHITECTURE.md) · 🇮🇳 [hi](../../../hi/docs/architecture/ARCHITECTURE.md) · 🇭🇺 [hu](../../../hu/docs/architecture/ARCHITECTURE.md) · 🇮🇩 [id](../../../id/docs/architecture/ARCHITECTURE.md) · 🇮🇩 [in](../../../in/docs/architecture/ARCHITECTURE.md) · 🇮🇹 [it](../../../it/docs/architecture/ARCHITECTURE.md) · 🇯🇵 [ja](../../../ja/docs/architecture/ARCHITECTURE.md) · 🇰🇷 [ko](../../../ko/docs/architecture/ARCHITECTURE.md) · 🇮🇳 [mr](../../../mr/docs/architecture/ARCHITECTURE.md) · 🇲🇾 [ms](../../../ms/docs/architecture/ARCHITECTURE.md) · 🇳🇱 [nl](../../../nl/docs/architecture/ARCHITECTURE.md) · 🇳🇴 [no](../../../no/docs/architecture/ARCHITECTURE.md) · 🇵🇭 [phi](../../../phi/docs/architecture/ARCHITECTURE.md) · 🇵🇱 [pl](../../../pl/docs/architecture/ARCHITECTURE.md) · 🇵🇹 [pt](../../../pt/docs/architecture/ARCHITECTURE.md) · 🇷🇴 [ro](../../../ro/docs/architecture/ARCHITECTURE.md) · 🇷🇺 [ru](../../../ru/docs/architecture/ARCHITECTURE.md) · 🇸🇰 [sk](../../../sk/docs/architecture/ARCHITECTURE.md) · 🇸🇪 [sv](../../../sv/docs/architecture/ARCHITECTURE.md) · 🇰🇪 [sw](../../../sw/docs/architecture/ARCHITECTURE.md) · 🇮🇳 [ta](../../../ta/docs/architecture/ARCHITECTURE.md) · 🇮🇳 [te](../../../te/docs/architecture/ARCHITECTURE.md) · 🇹🇭 [th](../../../th/docs/architecture/ARCHITECTURE.md) · 🇹🇷 [tr](../../../tr/docs/architecture/ARCHITECTURE.md) · 🇺🇦 [uk-UA](../../../uk-UA/docs/architecture/ARCHITECTURE.md) · 🇵🇰 [ur](../../../ur/docs/architecture/ARCHITECTURE.md) · 🇻🇳 [vi](../../../vi/docs/architecture/ARCHITECTURE.md) · 🇨🇳 [zh-CN](../../../zh-CN/docs/architecture/ARCHITECTURE.md)
+🌐 **Languages:** 🇺🇸 [English](pt-BR‐Architecture) · 🇸🇦 [ar](pt-BR‐Architecture) · 🇦🇿 [az](pt-BR‐Architecture) · 🇧🇬 [bg](pt-BR‐Architecture) · 🇧🇩 [bn](pt-BR‐Architecture) · 🇨🇿 [cs](pt-BR‐Architecture) · 🇩🇰 [da](pt-BR‐Architecture) · 🇩🇪 [de](pt-BR‐Architecture) · 🇪🇸 [es](pt-BR‐Architecture) · 🇮🇷 [fa](pt-BR‐Architecture) · 🇫🇮 [fi](pt-BR‐Architecture) · 🇫🇷 [fr](pt-BR‐Architecture) · 🇮🇳 [gu](pt-BR‐Architecture) · 🇮🇱 [he](pt-BR‐Architecture) · 🇮🇳 [hi](pt-BR‐Architecture) · 🇭🇺 [hu](pt-BR‐Architecture) · 🇮🇩 [id](pt-BR‐Architecture) · 🇮🇩 [in](pt-BR‐Architecture) · 🇮🇹 [it](pt-BR‐Architecture) · 🇯🇵 [ja](pt-BR‐Architecture) · 🇰🇷 [ko](pt-BR‐Architecture) · 🇮🇳 [mr](pt-BR‐Architecture) · 🇲🇾 [ms](pt-BR‐Architecture) · 🇳🇱 [nl](pt-BR‐Architecture) · 🇳🇴 [no](pt-BR‐Architecture) · 🇵🇭 [phi](pt-BR‐Architecture) · 🇵🇱 [pl](pt-BR‐Architecture) · 🇵🇹 [pt](pt-BR‐Architecture) · 🇷🇴 [ro](pt-BR‐Architecture) · 🇷🇺 [ru](pt-BR‐Architecture) · 🇸🇰 [sk](pt-BR‐Architecture) · 🇸🇪 [sv](pt-BR‐Architecture) · 🇰🇪 [sw](pt-BR‐Architecture) · 🇮🇳 [ta](pt-BR‐Architecture) · 🇮🇳 [te](pt-BR‐Architecture) · 🇹🇭 [th](pt-BR‐Architecture) · 🇹🇷 [tr](pt-BR‐Architecture) · 🇺🇦 [uk-UA](pt-BR‐Architecture) · 🇵🇰 [ur](pt-BR‐Architecture) · 🇻🇳 [vi](pt-BR‐Architecture) · 🇨🇳 [zh-CN](pt-BR‐Architecture)
 
 ---
 
@@ -16,7 +16,7 @@ lastUpdated: 2026-05-13
 
 # Arquitetura do OmniRoute
 
-🌐 **Idiomas:** 🇺🇸 [English](./ARCHITECTURE.md) | 🇧🇷 [Português (Brasil)](../i18n/pt-BR/docs/architecture/ARCHITECTURE.md) | 🇪🇸 [Español](../i18n/es/docs/architecture/ARCHITECTURE.md) | 🇫🇷 [Français](../i18n/fr/docs/architecture/ARCHITECTURE.md) | 🇮🇹 [Italiano](../i18n/it/docs/architecture/ARCHITECTURE.md) | 🇷🇺 [Русский](../i18n/ru/docs/architecture/ARCHITECTURE.md) | 🇨🇳 [中文 (简体)](../i18n/zh-CN/docs/architecture/ARCHITECTURE.md) | 🇩🇪 [Deutsch](../i18n/de/docs/architecture/ARCHITECTURE.md) | 🇮🇳 [हिन्दी](../i18n/in/docs/architecture/ARCHITECTURE.md) | 🇹🇭 [ไทย](../i18n/th/docs/architecture/ARCHITECTURE.md) | 🇺🇦 [Українська](../i18n/uk-UA/docs/architecture/ARCHITECTURE.md) | 🇸🇦 [العربية](../i18n/ar/docs/architecture/ARCHITECTURE.md) | 🇯🇵 [日本語](../i18n/ja/docs/architecture/ARCHITECTURE.md) | 🇻🇳 [Tiếng Việt](../i18n/vi/docs/architecture/ARCHITECTURE.md) | 🇧🇬 [Български](../i18n/bg/docs/architecture/ARCHITECTURE.md) | 🇩🇰 [Dansk](../i18n/da/docs/architecture/ARCHITECTURE.md) | 🇫🇮 [Suomi](../i18n/fi/docs/architecture/ARCHITECTURE.md) | 🇮🇱 [עברית](../i18n/he/docs/architecture/ARCHITECTURE.md) | 🇭🇺 [Magyar](../i18n/hu/docs/architecture/ARCHITECTURE.md) | 🇮🇩 [Bahasa Indonesia](../i18n/id/docs/architecture/ARCHITECTURE.md) | 🇰🇷 [한국어](../i18n/ko/docs/architecture/ARCHITECTURE.md) | 🇲🇾 [Bahasa Melayu](../i18n/ms/docs/architecture/ARCHITECTURE.md) | 🇳🇱 [Nederlands](../i18n/nl/docs/architecture/ARCHITECTURE.md) | 🇳🇴 [Norsk](../i18n/no/docs/architecture/ARCHITECTURE.md) | 🇵🇹 [Português (Portugal)](../i18n/pt/docs/architecture/ARCHITECTURE.md) | 🇷🇴 [Română](../i18n/ro/docs/architecture/ARCHITECTURE.md) | 🇵🇱 [Polski](../i18n/pl/docs/architecture/ARCHITECTURE.md) | 🇸🇰 [Slovenčina](../i18n/sk/docs/architecture/ARCHITECTURE.md) | 🇸🇪 [Svenska](../i18n/sv/docs/architecture/ARCHITECTURE.md) | 🇵🇭 [Filipino](../i18n/phi/docs/architecture/ARCHITECTURE.md) | 🇨🇿 [Čeština](../i18n/cs/docs/architecture/ARCHITECTURE.md)
+🌐 **Idiomas:** 🇺🇸 [English](pt-BR‐Architecture) | 🇧🇷 [Português (Brasil)](pt-BR‐Architecture) | 🇪🇸 [Español](pt-BR‐Architecture) | 🇫🇷 [Français](pt-BR‐Architecture) | 🇮🇹 [Italiano](pt-BR‐Architecture) | 🇷🇺 [Русский](pt-BR‐Architecture) | 🇨🇳 [中文 (简体)](pt-BR‐Architecture) | 🇩🇪 [Deutsch](pt-BR‐Architecture) | 🇮🇳 [हिन्दी](pt-BR‐Architecture) | 🇹🇭 [ไทย](pt-BR‐Architecture) | 🇺🇦 [Українська](pt-BR‐Architecture) | 🇸🇦 [العربية](pt-BR‐Architecture) | 🇯🇵 [日本語](pt-BR‐Architecture) | 🇻🇳 [Tiếng Việt](pt-BR‐Architecture) | 🇧🇬 [Български](pt-BR‐Architecture) | 🇩🇰 [Dansk](pt-BR‐Architecture) | 🇫🇮 [Suomi](pt-BR‐Architecture) | 🇮🇱 [עברית](pt-BR‐Architecture) | 🇭🇺 [Magyar](pt-BR‐Architecture) | 🇮🇩 [Bahasa Indonesia](pt-BR‐Architecture) | 🇰🇷 [한국어](pt-BR‐Architecture) | 🇲🇾 [Bahasa Melayu](pt-BR‐Architecture) | 🇳🇱 [Nederlands](pt-BR‐Architecture) | 🇳🇴 [Norsk](pt-BR‐Architecture) | 🇵🇹 [Português (Portugal)](pt-BR‐Architecture) | 🇷🇴 [Română](pt-BR‐Architecture) | 🇵🇱 [Polski](pt-BR‐Architecture) | 🇸🇰 [Slovenčina](pt-BR‐Architecture) | 🇸🇪 [Svenska](pt-BR‐Architecture) | 🇵🇭 [Filipino](pt-BR‐Architecture) | 🇨🇿 [Čeština](pt-BR‐Architecture)
 
 _Última atualização: 2026-05-13_
 
@@ -97,7 +97,7 @@ Modelo de execução principal:
 ## Diagramas de Referência
 
 Fontes Mermaid canônicas e controladas por versão para a plataforma v3.8.0 estão em
-[`docs/diagrams/`](../diagrams/README.md). Dois são reproduzidos abaixo para orientação;
+[`docs/diagrams/`](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/pt-BR/docs/diagrams/README.md). Dois são reproduzidos abaixo para orientação;
 os demais estão vinculados a seus guias específicos de domínio.
 
 ![Pipeline de requisição (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
@@ -107,7 +107,7 @@ os demais estão vinculados a seus guias específicos de domínio.
 ![Modelo de resiliência de 3 camadas](../diagrams/exported/resilience-3layers.svg)
 
 > Fonte: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — também vinculado a
-> [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) e à referência de resiliência `CLAUDE.md`.
+> [RESILIENCE_GUIDE.md](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/pt-BR/docs/architecture/RESILIENCE_GUIDE.md) e à referência de resiliência `CLAUDE.md`.
 
 ## Escopo e Limites
 
@@ -364,7 +364,7 @@ Principais capacidades:
   chamáveis a partir do painel.
 
 Para detalhes algorítmicos completos (fórmulas de fatores, ajuste de peso), veja
-[`docs/routing/AUTO-COMBO.md`](../routing/AUTO-COMBO.md).
+[`docs/routing/AUTO-COMBO.md`](pt-BR‐Auto-Combo).
 
 ### B. Agentes de Nuvem
 
@@ -381,7 +381,7 @@ de tarefas requerem autenticação de gerenciamento.
 - Armazenamento: tabela `cloud_agent_tasks`
 
 Para detalhes de provisionamento por agente e especificidades do OAuth, veja
-[`docs/frameworks/CLOUD_AGENT.md`](../frameworks/CLOUD_AGENT.md).
+[`docs/frameworks/CLOUD_AGENT.md`](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/pt-BR/docs/frameworks/CLOUD_AGENT.md).
 
 ### C. Guardrails
 
@@ -397,7 +397,7 @@ que chamadores subsequentes tentem novamente ou ramifiquem.
 - Contrato HTTP: violações aparecem como `503` com `error.code = "GUARDRAIL_VIOLATION"`
 
 Para autoria de regras e ajuste de limiares, veja
-[`docs/security/GUARDRAILS.md`](../security/GUARDRAILS.md).
+[`docs/security/GUARDRAILS.md`](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/pt-BR/docs/security/GUARDRAILS.md).
 
 ### D. Camada de Domínio
 
@@ -440,7 +440,7 @@ Rotas públicas vs rotas de gerenciamento são uma fronteira rígida: APIs de ag
 mutações de provedores requerem autenticação de gerenciamento (HTTP 401 se ausente).
 
 Para as regras completas de classificação de rotas, veja
-[`docs/architecture/AUTHZ_GUIDE.md`](./AUTHZ_GUIDE.md).
+[`docs/architecture/AUTHZ_GUIDE.md`](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/pt-BR/docs/architecture/AUTHZ_GUIDE.md).
 
 ### F. FSM de Workflow e Roteador Consciente de Tarefas
 
@@ -476,7 +476,7 @@ camadas globais de disjuntor / cooldown de conexão / bloqueio de modelo:
 - Cache de imagem do ChatGPT: `open-sse/services/chatgptImageCache.ts`
 
 Para o guia completo de furtividade e orientações operacionais, veja
-[`docs/security/STEALTH_GUIDE.md`](../security/STEALTH_GUIDE.md).
+[`docs/security/STEALTH_GUIDE.md`](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/pt-BR/docs/security/STEALTH_GUIDE.md).
 
 ### H. Webhooks, Cache de Raciocínio, Cache de Leitura
 
@@ -484,12 +484,12 @@ Para o guia completo de furtividade e orientações operacionais, veja
   - Dispatcher: `src/lib/webhookDispatcher.ts`
   - Armazenamento: tabela SQLite `webhooks` (via `src/lib/db/webhooks.ts`)
   - Painel: `/dashboard/webhooks` (assinaturas, segredos, histórico de tentativas)
-  - Para taxonomia de eventos e semântica de tentativas, veja [`docs/frameworks/WEBHOOKS.md`](../frameworks/WEBHOOKS.md).
+  - Para taxonomia de eventos e semântica de tentativas, veja [`docs/frameworks/WEBHOOKS.md`](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/pt-BR/docs/frameworks/WEBHOOKS.md).
 - **Cache de Raciocínio** — blocos de raciocínio replays para provedores que emitem
   tokens de pensamento (Claude, GLMT, etc.) para que turnos consecutivos possam pular o re-pensamento.
   - Camada de DB: `src/lib/db/reasoningCache.ts`
   - Camada de serviço: `open-sse/services/reasoningCache.ts`
-  - Para semântica de replay, veja [`docs/routing/REASONING_REPLAY.md`](../routing/REASONING_REPLAY.md).
+  - Para semântica de replay, veja [`docs/routing/REASONING_REPLAY.md`](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/pt-BR/docs/routing/REASONING_REPLAY.md).
 - **Cache de Leitura** — cache de resposta de curta duração indexado por assinatura e usado para
   colapsar tentativas idênticas de SDKs upstream quebrados.
   - Camada de DB: `src/lib/db/readCache.ts`
@@ -919,7 +919,7 @@ Todos os outros provedores (incluindo nós compatíveis personalizados) usam o `
 
 > **Nota:** A matriz abaixo é uma amostra representativa dos 177 provedores registrados no
 > OmniRoute v3.8.0. Para a lista canônica e continuamente atualizada, consulte
-> [`docs/reference/PROVIDER_REFERENCE.md`](../reference/PROVIDER_REFERENCE.md) (gerada automaticamente) ou a fonte
+> [`docs/reference/PROVIDER_REFERENCE.md`](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/pt-BR/docs/reference/PROVIDER_REFERENCE.md) (gerada automaticamente) ou a fonte
 > de verdade em `src/shared/constants/providers.ts` (validada pelo Zod na carga).
 
 | Provedor          | Formato          | Autenticação               | Stream           | Não-Stream | Atualização de Token | API de Uso           |

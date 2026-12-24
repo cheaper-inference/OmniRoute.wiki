@@ -615,7 +615,7 @@ To prevent this, always test migrations on a copy first.
 
 ## See Also
 
-- [USAGE_QUOTA_GUIDE.md](../features/USAGE_QUOTA_GUIDE.md) — usage tables
-- [MONITORING_GUIDE.md](./MONITORING_GUIDE.md) — health monitoring
-- [RELEASE_CHECKLIST.md](./RELEASE_CHECKLIST.md) — release flow
+- [USAGE_QUOTA_GUIDE.md](Usage-Quota-Guide) — usage tables
+- [MONITORING_GUIDE.md](Monitoring-Guide) — health monitoring
+- [RELEASE_CHECKLIST.md](Release-Checklist) — release flow
 - Source: `src/lib/db/` (80+ files, ~25K LOC)

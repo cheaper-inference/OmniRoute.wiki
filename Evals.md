@@ -197,7 +197,7 @@ can:
 ## Relationship with the Auto-Assessment RFC
 
 A separate, narrower assessment subsystem lives at `src/domain/assessment/`
-(see also [AUTO-COMBO.md](../routing/AUTO-COMBO.md) for the live scoring engine).
+(see also [AUTO-COMBO.md](Auto-Combo) for the live scoring engine).
 That subsystem targets the Auto Combo engine — automatically scoring providers and
 models so combos can self-heal when upstreams fail. It uses its own runner,
 its own categorizer, and its own scoring logic.
@@ -240,8 +240,8 @@ Common changes and where to make them:
 
 ## See Also
 
-- [USER_GUIDE.md](../guides/USER_GUIDE.md) — overall product walkthrough
-- [ARCHITECTURE.md](../architecture/ARCHITECTURE.md) — request pipeline reference
-- [AUTO-COMBO.md](../routing/AUTO-COMBO.md) — Auto Combo scoring engine (live runtime)
+- [USER_GUIDE.md](User-Guide) — overall product walkthrough
+- [ARCHITECTURE.md](Architecture) — request pipeline reference
+- [AUTO-COMBO.md](Auto-Combo) — Auto Combo scoring engine (live runtime)
 - Source: `src/lib/evals/`, `src/lib/db/evals.ts`, `src/app/api/evals/`
 - UI: `src/app/(dashboard)/dashboard/usage/components/EvalsTab.tsx`

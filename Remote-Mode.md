@@ -132,7 +132,7 @@ omniroute configure codex --provider glm --model glm/glm-5.2 --name glm52
 The written profile references the inference key by env var
 (`OMNIROUTE_API_KEY`) — the secret is never written to disk. For the one-time
 base Codex setup (the `[model_providers.omniroute]` block), see
-[CODEX-CLI-CONFIGURATION.md](./CODEX-CLI-CONFIGURATION.md).
+[CODEX-CLI-CONFIGURATION.md](Codex-CLI-Configuration).
 
 ---
 

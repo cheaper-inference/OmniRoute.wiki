@@ -201,4 +201,4 @@ connection error and never breaks sessions.
 
 ## Related Documentation
 
-- Supply-chain (provenance, SBOM, Trivy, Scorecard): [`docs/security/SUPPLY_CHAIN.md`](../security/SUPPLY_CHAIN.md)
+- Supply-chain (provenance, SBOM, Trivy, Scorecard): [`docs/security/SUPPLY_CHAIN.md`](Supply-Chain)

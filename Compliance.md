@@ -225,8 +225,8 @@ provider-management routes when they emit credential events:
 
 ## See Also
 
-- [`docs/security/GUARDRAILS.md`](./GUARDRAILS.md) — PII masking, prompt injection
-- [`docs/frameworks/MCP-SERVER.md`](../frameworks/MCP-SERVER.md) — MCP tool catalog and scopes
-- [`docs/reference/ENVIRONMENT.md`](../reference/ENVIRONMENT.md) — full env var reference
+- [`docs/security/GUARDRAILS.md`](Guardrails) — PII masking, prompt injection
+- [`docs/frameworks/MCP-SERVER.md`](MCP-Server) — MCP tool catalog and scopes
+- [`docs/reference/ENVIRONMENT.md`](Environment) — full env var reference
 - Source: `src/lib/compliance/`, `src/app/api/compliance/`,
   `src/app/api/mcp/audit/`, `src/lib/logEnv.ts`

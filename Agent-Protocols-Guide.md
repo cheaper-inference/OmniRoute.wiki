@@ -63,7 +63,7 @@ Do you need a cloud service to do work outside this machine (Codex Cloud / Devin
 
 ### Deep dive
 
-See [A2A-SERVER.md](./A2A-SERVER.md) for transport details, agent card structure, task TTL config, and the template for adding new skills.
+See [A2A-SERVER.md](A2A-Server) for transport details, agent card structure, task TTL config, and the template for adding new skills.
 
 ## 2. ACP — CLI Agents Registry
 
@@ -74,7 +74,7 @@ See [A2A-SERVER.md](./A2A-SERVER.md) for transport details, agent card structure
 
 ACP is OmniRoute's **local CLI agent inventory**. It detects which coding CLIs are installed on the host (Cursor, Cline, Claude Code, Codex CLI, Continue, etc.), resolves their versions, and surfaces them to the dashboard so the user can wire each CLI to point at OmniRoute.
 
-This is NOT an external protocol — it's an internal registry that powers the "CLI Tools" UI and the CLI fingerprint tracking (see [CLI-TOOLS.md](../reference/CLI-TOOLS.md)).
+This is NOT an external protocol — it's an internal registry that powers the "CLI Tools" UI and the CLI fingerprint tracking (see [CLI-TOOLS.md](CLI-Tools)).
 
 ### What it does
 
@@ -156,7 +156,7 @@ DELETE /api/v1/agents/tasks/[id]
 
 ### Deep dive
 
-See [CLOUD_AGENT.md](./CLOUD_AGENT.md) for the `CloudAgentBase` contract, per-agent specifics, schema details, and credential plumbing endpoints.
+See [CLOUD_AGENT.md](Cloud-Agent) for the `CloudAgentBase` contract, per-agent specifics, schema details, and credential plumbing endpoints.
 
 ## Comparison: A2A vs Cloud Agents
 
@@ -271,9 +271,9 @@ curl http://localhost:20128/api/v1/agents/tasks/<task-id> \
 
 ## See Also
 
-- [A2A-SERVER.md](./A2A-SERVER.md) — A2A deep dive
-- [CLOUD_AGENT.md](./CLOUD_AGENT.md) — Cloud Agents deep dive
-- [CLI-TOOLS.md](../reference/CLI-TOOLS.md) — External CLI integrations (uses ACP)
-- [SKILLS.md](./SKILLS.md) — Skills framework (different from A2A skills — local execution sandbox)
-- [API_REFERENCE.md](../reference/API_REFERENCE.md#agents-protocol) — endpoint reference
+- [A2A-SERVER.md](A2A-Server) — A2A deep dive
+- [CLOUD_AGENT.md](Cloud-Agent) — Cloud Agents deep dive
+- [CLI-TOOLS.md](CLI-Tools) — External CLI integrations (uses ACP)
+- [SKILLS.md](Skills) — Skills framework (different from A2A skills — local execution sandbox)
+- [API_REFERENCE.md](API-Reference#agents-protocol) — endpoint reference
 - Source: `src/lib/{a2a,acp,cloudAgent}/`

@@ -217,7 +217,7 @@ Go to Providers → click on the provider → click **Disconnect**.
 
 ## What's Next?
 
-- **[Auto-Combo Guide](./AUTO-COMBO-GUIDE.md)** — Let OmniRoute pick the best AI for you
-- **[Free Tiers Guide](./FREE-TIERS-GUIDE.md)** — Get free AI with no credit card
-- **[Troubleshooting](./TROUBLESHOOTING.md)** — Fix common issues
-- **[Provider Reference](../reference/PROVIDER_REFERENCE.md)** — Full list of 226 providers
+- **[Auto-Combo Guide](Auto-Combo-Guide)** — Let OmniRoute pick the best AI for you
+- **[Free Tiers Guide](Free-Tiers-Guide)** — Get free AI with no credit card
+- **[Troubleshooting](Troubleshooting)** — Fix common issues
+- **[Provider Reference](Provider-Reference)** — Full list of 226 providers

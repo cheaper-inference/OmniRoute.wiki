@@ -24,7 +24,7 @@ their own rules. Presenting one of these credentials is therefore not universall
 mandatory, and possessing one is not universally sufficient without the required
 scope and route locality.
 
-Related: [Remote Mode](./REMOTE-MODE.md) (how `oma_live_…` is minted for a remote CLI).
+Related: [Remote Mode](Remote-Mode) (how `oma_live_…` is minted for a remote CLI).
 
 ---
 
@@ -73,7 +73,7 @@ chat client key for automation unless you deliberately granted that scope.
 ### Scoped Access Token (`oma_live_…`)
 
 1. Dashboard: **Settings → Access Tokens** → create (name + scope). **The secret is shown once.**
-2. Or CLI: `omniroute connect <host>` (password → token). See [Remote Mode](./REMOTE-MODE.md).
+2. Or CLI: `omniroute connect <host>` (password → token). See [Remote Mode](Remote-Mode).
 3. Header: `Authorization: Bearer oma_live_…`
 4. Revoke from the same Access Tokens page (or delete the CLI context).
 5. Server stores only a hash. Treat the plaintext like a password.

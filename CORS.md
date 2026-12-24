@@ -90,7 +90,7 @@ separately from this CORS guidance.
 - If OmniRoute runs behind a reverse proxy / tunnel (nginx, Caddy, Cloudflare
   Tunnel, Tailscale), CORS is **not** your only control — the loopback route
   guard still protects spawn-capable routes (see
-  [ROUTE_GUARD_TIERS](./ROUTE_GUARD_TIERS.md)). Do not forge
+  [ROUTE_GUARD_TIERS](Route-Guard-Tiers)). Do not forge
   `X-Forwarded-For: 127.0.0.1` to "fix" a 403; that re-opens the RCE class the
   route guard closes.
 - Confirm the runtime state: the dashboard shows a **persistent amber banner**
@@ -156,6 +156,6 @@ Security tab), not in the proxy.
 
 ## See also
 
-- [Route Guard Tiers](./ROUTE_GUARD_TIERS.md) — loopback enforcement for
+- [Route Guard Tiers](Route-Guard-Tiers) — loopback enforcement for
   spawn-capable routes (a separate, complementary control).
-- [Authorization Guide](../architecture/AUTHZ_GUIDE.md) — the full auth pipeline.
+- [Authorization Guide](Authz-Guide) — the full auth pipeline.

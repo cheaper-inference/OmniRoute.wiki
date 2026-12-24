@@ -30,7 +30,7 @@ OmniRoute has two distinct but complementary skill systems:
 
 **Agent Skills** are the documentation catalog — they explain to external agents *how to use* OmniRoute's REST API and CLI, with structured SKILL.md files that can be fed directly into agent prompts.
 
-For the Agent Skills catalog, generator, MCP tools, and A2A skill, see [docs/frameworks/AGENT-SKILLS.md](./AGENT-SKILLS.md).
+For the Agent Skills catalog, generator, MCP tools, and A2A skill, see [docs/frameworks/AGENT-SKILLS.md](Agent-Skills).
 
 ---
 
@@ -253,13 +253,13 @@ Four MCP tools wrap the skills surface (`open-sse/mcp-server/tools/skillTools.ts
 | `omniroute_skills_execute`    | Execute a skill with an input payload                        |
 | `omniroute_skills_executions` | Recent execution history (default 50, max 100)               |
 
-See [MCP-SERVER.md](./MCP-SERVER.md) for transport setup and scope assignments.
+See [MCP-SERVER.md](MCP-Server) for transport setup and scope assignments.
 
 ---
 
 ## A2A Integration
 
-`src/lib/skills/a2a.ts` exports the `memory_aware_routing` A2A skill descriptor and a `registerA2ASkill(registry)` helper. Custom A2A skills live in `src/lib/a2a/skills/` and are dispatched via `A2A_SKILL_HANDLERS` (`src/lib/a2a/taskExecution.ts`). See [A2A-SERVER.md](./A2A-SERVER.md) for the full task lifecycle.
+`src/lib/skills/a2a.ts` exports the `memory_aware_routing` A2A skill descriptor and a `registerA2ASkill(registry)` helper. Custom A2A skills live in `src/lib/a2a/skills/` and are dispatched via `A2A_SKILL_HANDLERS` (`src/lib/a2a/taskExecution.ts`). See [A2A-SERVER.md](A2A-Server) for the full task lifecycle.
 
 ---
 
@@ -469,15 +469,15 @@ const config: SkillConfig = {
 | System | `execute_command` (sandboxed CLI execution) | MANUAL |
 ### Adding a Custom Skill
 
-See the [Plugin SDK & Skills Integration](../plugins/PLUGIN_SDK.md) for how to add a custom skill via the plugin system.
+See the [Plugin SDK & Skills Integration](Plugin-SDK) for how to add a custom skill via the plugin system.
 
 ---
 
 ## See Also
 
-- [MCP-SERVER.md](./MCP-SERVER.md) — MCP tool registration and transports
-- [A2A-SERVER.md](./A2A-SERVER.md) — A2A task lifecycle and skill dispatch
-- [USER_GUIDE.md](../guides/USER_GUIDE.md#-skills-system) — user-facing introduction
-- [ARCHITECTURE.md](../architecture/ARCHITECTURE.md) — request pipeline and component map
+- [MCP-SERVER.md](MCP-Server) — MCP tool registration and transports
+- [A2A-SERVER.md](A2A-Server) — A2A task lifecycle and skill dispatch
+- [USER_GUIDE.md](User-Guide#-skills-system) — user-facing introduction
+- [ARCHITECTURE.md](Architecture) — request pipeline and component map
 - Source: `src/lib/skills/`, `src/app/api/skills/`, `open-sse/mcp-server/tools/skillTools.ts`
 - Tests: `src/lib/skills/__tests__/integration.test.ts`

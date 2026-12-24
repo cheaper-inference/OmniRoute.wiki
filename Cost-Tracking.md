@@ -6,7 +6,7 @@
 How OmniRoute estimates, records, and reports the cost of every request — and why the
 dashboard number is a **savings tracker**, not a bill.
 
-See also: [User Guide](./USER_GUIDE.md) · [Features Gallery](./FEATURES.md)
+See also: [User Guide](User-Guide) · [Features Gallery](Features)
 
 ---
 
@@ -23,7 +23,7 @@ counts by a model's pricing rates. These numbers power the **Costs** dashboard, 
 > of what the same traffic would have cost at standard list prices, so you can see where
 > your usage is concentrated and how much routing to cheaper/free providers is saving you.
 
-This framing is stated directly in the project [README](../../README.md) ("the dashboard
+This framing is stated directly in the project [README](https://github.com/cheaper-inference/OmniRoute/blob/main/README.md) ("the dashboard
 'cost' is a savings tracker, not a bill").
 
 Because the number is an estimate:
@@ -254,5 +254,5 @@ omniroute pricing defaults set [--input <p>] [--output <p>] [--cache-read <p>] [
 
 ---
 
-For where this fits in the broader dashboard, see the [User Guide](./USER_GUIDE.md) and
-the [Features Gallery](./FEATURES.md).
+For where this fits in the broader dashboard, see the [User Guide](User-Guide) and
+the [Features Gallery](Features).

@@ -443,7 +443,7 @@ metadata?}` → wraps `createMemory()`. Accepts only the 4 canonical types:
   entries, optionally filters by created-before timestamp, then deletes each
   via `deleteMemory()` (which also removes vectors from sqlite-vec + Qdrant).
 
-See [MCP-SERVER.md](./MCP-SERVER.md) for transport and scope details.
+See [MCP-SERVER.md](MCP-Server) for transport and scope details.
 
 ## Dashboard (Memory Studio)
 
@@ -507,10 +507,10 @@ default TTL 5 min).
 
 ## See Also
 
-- [SKILLS.md](./SKILLS.md) — the `skillsEnabled` setting injects tool
+- [SKILLS.md](Skills) — the `skillsEnabled` setting injects tool
   definitions alongside memory.
-- [MCP-SERVER.md](./MCP-SERVER.md) — MCP transport / scopes.
-- [API_REFERENCE.md](../reference/API_REFERENCE.md) — broader API surface.
+- [MCP-SERVER.md](MCP-Server) — MCP transport / scopes.
+- [API_REFERENCE.md](API-Reference) — broader API surface.
 - Source modules:
   - `src/lib/memory/types.ts`, `schemas.ts`
   - `src/lib/memory/store.ts`, `retrieval.ts`, `injection.ts`, `reindex.ts`

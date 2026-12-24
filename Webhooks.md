@@ -250,7 +250,7 @@ absence).
 
 ## See Also
 
-- [API_REFERENCE.md](../reference/API_REFERENCE.md) — full management API surface
-- [RESILIENCE_GUIDE.md](../architecture/RESILIENCE_GUIDE.md) — circuit breaker / cooldown
+- [API_REFERENCE.md](API-Reference) — full management API surface
+- [RESILIENCE_GUIDE.md](Resilience-Guide) — circuit breaker / cooldown
   semantics that drive `provider.error` / `provider.recovered`
 - Source: `src/lib/webhookDispatcher.ts`, `src/lib/db/webhooks.ts`

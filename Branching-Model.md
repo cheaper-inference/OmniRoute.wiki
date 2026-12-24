@@ -9,7 +9,7 @@ branch for the active cycle, `main` for the published line, and an immutable
 `main` is expected — not a mix-up.
 
 Maintainer detail lives in `CLAUDE.md` (Hard Rule #21) and
-[RELEASE_CHECKLIST.md](./RELEASE_CHECKLIST.md). This page is the public
+[RELEASE_CHECKLIST.md](Release-Checklist). This page is the public
 contributor-facing summary.
 
 ## At a glance
@@ -59,7 +59,7 @@ gh issue list --repo diegosouzapw/OmniRoute --label release-freeze --state open
 ```
 
 Merge mechanics (owner `queue` label → Mergify) are documented in
-[MERGE_TRAIN.md](./MERGE_TRAIN.md).
+[MERGE_TRAIN.md](Merge-Train).
 
 ## Why both a branch and a tag?
 
@@ -74,7 +74,7 @@ release PR to finish.
 
 ## Related docs
 
-- [CONTRIBUTING.md](../../CONTRIBUTING.md) — setup, tests, PR checklist
-- [RELEASE_CHECKLIST.md](./RELEASE_CHECKLIST.md) — pre-ship validation
-- [MERGE_TRAIN.md](./MERGE_TRAIN.md) — merge queue and fallback train
-- [RELEASE_GREEN.md](./RELEASE_GREEN.md) — keeping the release tip green
+- [CONTRIBUTING.md](https://github.com/cheaper-inference/OmniRoute/blob/main/CONTRIBUTING.md) — setup, tests, PR checklist
+- [RELEASE_CHECKLIST.md](Release-Checklist) — pre-ship validation
+- [MERGE_TRAIN.md](Merge-Train) — merge queue and fallback train
+- [RELEASE_GREEN.md](Release-Green) — keeping the release tip green

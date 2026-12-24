@@ -22,7 +22,7 @@ registry URL, in which case the fetch is hardened by a DNS-resolving SSRF guard
 Every plugin route is **loopback-only** (Tier 1 — `LOCAL_ONLY`): plugins load
 and execute code in child processes, so the routes are unreachable from a
 non-loopback origin regardless of auth. See
-[`docs/security/ROUTE_GUARD_TIERS.md`](../security/ROUTE_GUARD_TIERS.md).
+[`docs/security/ROUTE_GUARD_TIERS.md`](Route-Guard-Tiers).
 
 ## How It Fits Together
 
@@ -192,7 +192,7 @@ Plugins execute code in spawned child processes, so the entire `/api/plugins`
 surface is classified `LOCAL_ONLY` (Tier 1). Loopback enforcement runs
 unconditionally **before** any auth check, so a leaked management token reaching
 the box over a tunnel still cannot install, activate, or uninstall a plugin.
-See [`docs/security/ROUTE_GUARD_TIERS.md`](../security/ROUTE_GUARD_TIERS.md) and
+See [`docs/security/ROUTE_GUARD_TIERS.md`](Route-Guard-Tiers) and
 Hard Rules #15 / #17.
 
 ### Marketplace registry SSRF guard
@@ -335,11 +335,11 @@ A per-plugin config page lives at `/dashboard/plugins/[name]/config`
 
 ## See Also
 
-- [`docs/security/ROUTE_GUARD_TIERS.md`](../security/ROUTE_GUARD_TIERS.md) —
+- [`docs/security/ROUTE_GUARD_TIERS.md`](Route-Guard-Tiers) —
   why `/api/plugins` is loopback-only (Tier 1)
-- [`docs/frameworks/SKILLS.md`](./SKILLS.md) — the related skills framework
+- [`docs/frameworks/SKILLS.md`](Skills) — the related skills framework
   (`src/lib/skills/`); plugins may declare skills in their manifest
-- [`docs/frameworks/WEBHOOKS.md`](./WEBHOOKS.md) — event-driven outbound
+- [`docs/frameworks/WEBHOOKS.md`](Webhooks) — event-driven outbound
   integrations
-- [`docs/security/ERROR_SANITIZATION.md`](../security/ERROR_SANITIZATION.md) —
+- [`docs/security/ERROR_SANITIZATION.md`](Error-Sanitization) —
   the `buildErrorBody()` pattern every plugin route uses for error responses

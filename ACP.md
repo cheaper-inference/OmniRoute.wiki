@@ -546,11 +546,11 @@ const agents = detectInstalledAgents();
 
 ## What's Next?
 
-- **[API Reference](../reference/API_REFERENCE.md)** — REST API endpoints
-- **[Provider Reference](../reference/PROVIDER_REFERENCE.md)** — All 226 providers
-- **[MCP Server](./MCP-SERVER.md)** — Model Context Protocol integration
-- **[A2A Server](./A2A-SERVER.md)** — Agent-to-Agent protocol
-- **[Cloud Agent](./CLOUD_AGENT.md)** — Cloud-based agents
+- **[API Reference](API-Reference)** — REST API endpoints
+- **[Provider Reference](Provider-Reference)** — All 226 providers
+- **[MCP Server](MCP-Server)** — Model Context Protocol integration
+- **[A2A Server](A2A-Server)** — Agent-to-Agent protocol
+- **[Cloud Agent](Cloud-Agent)** — Cloud-based agents
 
 ---
 

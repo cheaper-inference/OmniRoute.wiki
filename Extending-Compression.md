@@ -6,10 +6,10 @@
 > **TL;DR**: OmniRoute's compression engine is **pluggable** — you can register custom engines, ship language packs for new languages, and compose stacked pipelines. This guide shows how.
 
 **Related guides:**
-- [COMPRESSION_GUIDE.md](./COMPRESSION_GUIDE.md) — Full pipeline overview
-- [COMPRESSION_ENGINES.md](./COMPRESSION_ENGINES.md) — Engine registry and built-in engines
-- [RTK_COMPRESSION.md](./RTK_COMPRESSION.md) — RTK engine and custom filters
-- [COMPRESSION_RULES_FORMAT.md](./COMPRESSION_RULES_FORMAT.md) — Rule pack format reference
+- [COMPRESSION_GUIDE.md](Compression-Guide) — Full pipeline overview
+- [COMPRESSION_ENGINES.md](Compression-Engines) — Engine registry and built-in engines
+- [RTK_COMPRESSION.md](RTK-Compression) — RTK engine and custom filters
+- [COMPRESSION_RULES_FORMAT.md](Compression-Rules-Format) — Rule pack format reference
 
 ---
 
@@ -539,9 +539,9 @@ To drive it from config, set `mode: "stacked"` and provide the step array under
 | `ultra` | Yes | 40 | messages, code_blocks |
 ### See Also
 
-- [COMPRESSION_GUIDE.md](./COMPRESSION_GUIDE.md) — Pipeline overview
-- [COMPRESSION_ENGINES.md](./COMPRESSION_ENGINES.md) — Engine registry reference
-- [COMPRESSION_RULES_FORMAT.md](./COMPRESSION_RULES_FORMAT.md) — Rule format spec
-- [COMPRESSION_LANGUAGE_PACKS.md](./COMPRESSION_LANGUAGE_PACKS.md) — Language pack details
-- [RTK_COMPRESSION.md](./RTK_COMPRESSION.md) — RTK engine and custom filters
+- [COMPRESSION_GUIDE.md](Compression-Guide) — Pipeline overview
+- [COMPRESSION_ENGINES.md](Compression-Engines) — Engine registry reference
+- [COMPRESSION_RULES_FORMAT.md](Compression-Rules-Format) — Rule format spec
+- [COMPRESSION_LANGUAGE_PACKS.md](Compression-Language-Packs) — Language pack details
+- [RTK_COMPRESSION.md](RTK-Compression) — RTK engine and custom filters
 - Source: `open-sse/services/compression/` (117 files, ~250KB)

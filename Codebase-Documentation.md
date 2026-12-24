@@ -8,7 +8,7 @@
 > **Audience:** Engineers contributing to OmniRoute or building integrations on top of it.
 >
 > For high-level architecture diagrams and the reasoning behind each subsystem, read
-> [ARCHITECTURE.md](./ARCHITECTURE.md). For deep dives on individual subsystems
+> [ARCHITECTURE.md](Architecture). For deep dives on individual subsystems
 > (Auto Combo, MCP server, A2A server, Skills, Memory, Cloud Agents, Resilience,
 > Compression, etc.) see their dedicated files in this `docs/` directory.
 
@@ -299,7 +299,7 @@ table groups the actual directories and notable top-level files.
 | `runtime/`        | Runtime feature detection                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | `search/`         | `executeWebSearch.ts`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | `services/`       | Embedded services framework: `ServiceSupervisor.ts` (generic child-process supervisor with operation lock, ring buffer, health checker), `bootstrap.ts` (process-level registration and auto-start), `registry.ts` (tool → supervisor map), `apiKey.ts` (AES-256-GCM key store), `modelSync.ts` (periodic model sync), `ringBuffer.ts` (5 MB circular log buffer), `healthCheck.ts` (HTTP health probe), `types.ts`, `embedWsProxy.ts` (WebSocket proxy), `installers/{ninerouter,cliproxy}.ts`. See `docs/frameworks/EMBEDDED-SERVICES.md` |
-| `agentSkills/`    | Agent Skills catalog + generator: `catalog.ts` (getCatalog/getSkillById/filterCatalog/computeCoverage), `generator.ts` (generateAgentSkills → writes `skills/{id}/SKILL.md`), `openapiParser.ts` (extracts REST endpoints from OpenAPI spec), `cliRegistryParser.ts` (extracts CLI subcommands from bin/cli-registry), `schemas.ts` (Zod: AgentSkillSchema, SkillCoverageSchema, ListQuerySchema, GenerateBodySchema), `types.ts` (AgentSkill, SkillCoverage, SkillMarkdown, GeneratorReport). Consumed by REST routes (`/api/agent-skills/*`), MCP tools (`omniroute_agent_skills_*`), and A2A skill `list-capabilities`. See [AGENT-SKILLS.md](../frameworks/AGENT-SKILLS.md). |
+| `agentSkills/`    | Agent Skills catalog + generator: `catalog.ts` (getCatalog/getSkillById/filterCatalog/computeCoverage), `generator.ts` (generateAgentSkills → writes `skills/{id}/SKILL.md`), `openapiParser.ts` (extracts REST endpoints from OpenAPI spec), `cliRegistryParser.ts` (extracts CLI subcommands from bin/cli-registry), `schemas.ts` (Zod: AgentSkillSchema, SkillCoverageSchema, ListQuerySchema, GenerateBodySchema), `types.ts` (AgentSkill, SkillCoverage, SkillMarkdown, GeneratorReport). Consumed by REST routes (`/api/agent-skills/*`), MCP tools (`omniroute_agent_skills_*`), and A2A skill `list-capabilities`. See [AGENT-SKILLS.md](Agent-Skills). |
 | `skills/`         | Skill framework: `registry.ts`, `executor.ts`, `interception.ts`, `injection.ts`, `sandbox.ts`, `custom.ts`, `hybrid.ts`, `builtins.ts`, `a2a.ts`, `providerSettings.ts`, `schemas.ts`, `skillssh.ts`, `types.ts`, plus `builtin/browser.ts`                                                                                                                                                                                                                                                                                                |
 | `spend/`          | `batchWriter.ts` (write-behind buffer)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | `sync/`           | `bundle.ts`, `tokens.ts` (Cloud Sync)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
@@ -549,7 +549,7 @@ Highlights (full list under `open-sse/services/`):
   `runtimeHeartbeat.ts`, `descriptionCompressor.ts`, `schemas/{tools, a2a, audit, index}.ts`,
   `tools/{advancedTools, compressionTools, memoryTools, skillTools}.ts`,
   plus tests under `__tests__/`.
-- See [MCP-SERVER.md](../frameworks/MCP-SERVER.md) for the full tool catalog.
+- See [MCP-SERVER.md](MCP-Server) for the full tool catalog.
 
 ### 4.7 `open-sse/config/`
 
@@ -725,8 +725,8 @@ Client request
 | Connection cooldown      | One account/key               | `markAccountUnavailable()` in `src/sse/services/auth.ts`; consumed by `accountFallback.checkFallbackError()` |
 | Model lockout            | Provider + connection + model | `open-sse/services/accountFallback.ts`, persisted in `domain_lockout_state`                                  |
 
-See [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) and the dedicated section in
-[CLAUDE.md](../../CLAUDE.md).
+See [RESILIENCE_GUIDE.md](Resilience-Guide) and the dedicated section in
+[CLAUDE.md](https://github.com/cheaper-inference/OmniRoute/blob/main/CLAUDE.md).
 
 ---
 
@@ -770,11 +770,11 @@ See [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) and the dedicated section in
 2. Assign the appropriate scope(s) in `src/shared/constants/mcpScopes.ts`.
 3. Register the tool in `open-sse/mcp-server/server.ts`.
 4. Add tests under `open-sse/mcp-server/__tests__/`.
-5. Update [MCP-SERVER.md](../frameworks/MCP-SERVER.md).
+5. Update [MCP-SERVER.md](MCP-Server).
 
 ### Add a new A2A skill
 
-See [A2A-SERVER.md § Adding a New Skill](../frameworks/A2A-SERVER.md). Skills live in
+See [A2A-SERVER.md § Adding a New Skill](A2A-Server). Skills live in
 `src/lib/a2a/skills/` and are registered through the A2A task manager.
 
 ---
@@ -824,20 +824,20 @@ See [A2A-SERVER.md § Adding a New Skill](../frameworks/A2A-SERVER.md). Skills l
 
 ## 13. See Also
 
-- [ARCHITECTURE.md](./ARCHITECTURE.md) — high-level architecture and module
+- [ARCHITECTURE.md](Architecture) — high-level architecture and module
   responsibilities.
-- [API_REFERENCE.md](../reference/API_REFERENCE.md) — public + management API reference.
-- [FEATURES.md](../guides/FEATURES.md) — feature matrix and version highlights.
-- [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) — circuit breaker, cooldown,
+- [API_REFERENCE.md](API-Reference) — public + management API reference.
+- [FEATURES.md](Features) — feature matrix and version highlights.
+- [RESILIENCE_GUIDE.md](Resilience-Guide) — circuit breaker, cooldown,
   lockout deep dive.
-- [AUTO-COMBO.md](../routing/AUTO-COMBO.md) — Auto Combo scoring and strategies.
-- [MCP-SERVER.md](../frameworks/MCP-SERVER.md) — full MCP tool catalog + transports.
-- [A2A-SERVER.md](../frameworks/A2A-SERVER.md) — A2A protocol skills and discovery.
-- [COMPRESSION_GUIDE.md](../compression/COMPRESSION_GUIDE.md) — RTK + Caveman compression.
-- [CLI-TOOLS.md](../reference/CLI-TOOLS.md) — CLI integrations.
-- [ELECTRON_GUIDE.md](../guides/ELECTRON_GUIDE.md) (if present), [DOCKER_GUIDE.md](../guides/DOCKER_GUIDE.md), [FLY_IO_DEPLOYMENT_GUIDE.md](../ops/FLY_IO_DEPLOYMENT_GUIDE.md), [VM_DEPLOYMENT_GUIDE.md](../ops/VM_DEPLOYMENT_GUIDE.md), [TERMUX_GUIDE.md](../guides/TERMUX_GUIDE.md), [PWA_GUIDE.md](../guides/PWA_GUIDE.md) — deployment targets.
-- [TROUBLESHOOTING.md](../guides/TROUBLESHOOTING.md) — common operational issues.
-- [CONTRIBUTING.md](../../CONTRIBUTING.md) — contributor workflow.
-- [CLAUDE.md](../../CLAUDE.md) — repo rules for Claude Code (the source of truth
+- [AUTO-COMBO.md](Auto-Combo) — Auto Combo scoring and strategies.
+- [MCP-SERVER.md](MCP-Server) — full MCP tool catalog + transports.
+- [A2A-SERVER.md](A2A-Server) — A2A protocol skills and discovery.
+- [COMPRESSION_GUIDE.md](Compression-Guide) — RTK + Caveman compression.
+- [CLI-TOOLS.md](CLI-Tools) — CLI integrations.
+- [ELECTRON_GUIDE.md](Electron-Guide) (if present), [DOCKER_GUIDE.md](Docker-Guide), [FLY_IO_DEPLOYMENT_GUIDE.md](Fly-io-Deployment-Guide), [VM_DEPLOYMENT_GUIDE.md](VM-Deployment-Guide), [TERMUX_GUIDE.md](Termux-Guide), [PWA_GUIDE.md](PWA-Guide) — deployment targets.
+- [TROUBLESHOOTING.md](Troubleshooting) — common operational issues.
+- [CONTRIBUTING.md](https://github.com/cheaper-inference/OmniRoute/blob/main/CONTRIBUTING.md) — contributor workflow.
+- [CLAUDE.md](https://github.com/cheaper-inference/OmniRoute/blob/main/CLAUDE.md) — repo rules for Claude Code (the source of truth
   for many of the conventions above).
-- [AGENTS.md](../../AGENTS.md) — deeper architecture reference used by agents.
+- [AGENTS.md](https://github.com/cheaper-inference/OmniRoute/blob/main/AGENTS.md) — deeper architecture reference used by agents.

@@ -78,7 +78,7 @@ writeFileSync("opencode.json", JSON.stringify(config, null, 2));
 
 For a non-destructive merge against an existing file, replicate `mergeOpenCodeConfigText()` from `opencodeConfig.ts` or call the CLI generator.
 
-See the [package README](../../@omniroute/opencode-provider/README.md) for the full API.
+See the [package README](https://github.com/cheaper-inference/OmniRoute/blob/main/@omniroute/opencode-provider/README.md) for the full API.
 
 ---
 
@@ -112,7 +112,7 @@ export const OMNIROUTE_DEFAULT_OPENCODE_MODELS = [
 
 You can override via `models: [...]`. Recommended additions:
 
-- `"auto"` — surfaces OmniRoute's [Auto-Combo](../routing/AUTO-COMBO.md) zero-config router. Lets OpenCode pick "the best available model" without you hard-coding the catalog.
+- `"auto"` — surfaces OmniRoute's [Auto-Combo](Auto-Combo) zero-config router. Lets OpenCode pick "the best available model" without you hard-coding the catalog.
 - `"<combo-name>"` — any combo you've defined in the dashboard; OmniRoute resolves it transparently.
 
 ---
@@ -156,7 +156,7 @@ For Anthropic-style clients that send `x-api-key` + `anthropic-version`, OmniRou
 
 ## See also
 
-- [API reference](../reference/API_REFERENCE.md) — full OmniRoute REST surface
-- [Auto-Combo](../routing/AUTO-COMBO.md) — what `model: "auto"` means
-- [`@omniroute/opencode-provider` README](../../@omniroute/opencode-provider/README.md)
+- [API reference](API-Reference) — full OmniRoute REST surface
+- [Auto-Combo](Auto-Combo) — what `model: "auto"` means
+- [`@omniroute/opencode-provider` README](https://github.com/cheaper-inference/OmniRoute/blob/main/@omniroute/opencode-provider/README.md)
 - Source: `src/shared/services/opencodeConfig.ts`, `src/lib/cli-helper/config-generator/opencode.ts`, `@omniroute/opencode-provider/src/index.ts`

@@ -2,7 +2,7 @@
 
 # OmniRoute — Dashboard Features Gallery (中文 (简体))
 
-🌐 **Languages:** 🇺🇸 [English](../../../../docs/FEATURES.md) · 🇸🇦 [ar](../../ar/docs/FEATURES.md) · 🇧🇬 [bg](../../bg/docs/FEATURES.md) · 🇧🇩 [bn](../../bn/docs/FEATURES.md) · 🇨🇿 [cs](../../cs/docs/FEATURES.md) · 🇩🇰 [da](../../da/docs/FEATURES.md) · 🇩🇪 [de](../../de/docs/FEATURES.md) · 🇪🇸 [es](../../es/docs/FEATURES.md) · 🇮🇷 [fa](../../fa/docs/FEATURES.md) · 🇫🇮 [fi](../../fi/docs/FEATURES.md) · 🇫🇷 [fr](../../fr/docs/FEATURES.md) · 🇮🇳 [gu](../../gu/docs/FEATURES.md) · 🇮🇱 [he](../../he/docs/FEATURES.md) · 🇮🇳 [hi](../../hi/docs/FEATURES.md) · 🇭🇺 [hu](../../hu/docs/FEATURES.md) · 🇮🇩 [id](../../id/docs/FEATURES.md) · 🇮🇹 [it](../../it/docs/FEATURES.md) · 🇯🇵 [ja](../../ja/docs/FEATURES.md) · 🇰🇷 [ko](../../ko/docs/FEATURES.md) · 🇮🇳 [mr](../../mr/docs/FEATURES.md) · 🇲🇾 [ms](../../ms/docs/FEATURES.md) · 🇳🇱 [nl](../../nl/docs/FEATURES.md) · 🇳🇴 [no](../../no/docs/FEATURES.md) · 🇵🇭 [phi](../../phi/docs/FEATURES.md) · 🇵🇱 [pl](../../pl/docs/FEATURES.md) · 🇵🇹 [pt](../../pt/docs/FEATURES.md) · 🇧🇷 [pt-BR](../../pt-BR/docs/FEATURES.md) · 🇷🇴 [ro](../../ro/docs/FEATURES.md) · 🇷🇺 [ru](../../ru/docs/FEATURES.md) · 🇸🇰 [sk](../../sk/docs/FEATURES.md) · 🇸🇪 [sv](../../sv/docs/FEATURES.md) · 🇰🇪 [sw](../../sw/docs/FEATURES.md) · 🇮🇳 [ta](../../ta/docs/FEATURES.md) · 🇮🇳 [te](../../te/docs/FEATURES.md) · 🇹🇭 [th](../../th/docs/FEATURES.md) · 🇹🇷 [tr](../../tr/docs/FEATURES.md) · 🇺🇦 [uk-UA](../../uk-UA/docs/FEATURES.md) · 🇵🇰 [ur](../../ur/docs/FEATURES.md) · 🇻🇳 [vi](../../vi/docs/FEATURES.md) · 🇨🇳 [zh-CN](../../zh-CN/docs/FEATURES.md)
+🌐 **Languages:** 🇺🇸 [English](zh-CN‐Features) · 🇸🇦 [ar](zh-CN‐Features) · 🇧🇬 [bg](zh-CN‐Features) · 🇧🇩 [bn](zh-CN‐Features) · 🇨🇿 [cs](zh-CN‐Features) · 🇩🇰 [da](zh-CN‐Features) · 🇩🇪 [de](zh-CN‐Features) · 🇪🇸 [es](zh-CN‐Features) · 🇮🇷 [fa](zh-CN‐Features) · 🇫🇮 [fi](zh-CN‐Features) · 🇫🇷 [fr](zh-CN‐Features) · 🇮🇳 [gu](zh-CN‐Features) · 🇮🇱 [he](zh-CN‐Features) · 🇮🇳 [hi](zh-CN‐Features) · 🇭🇺 [hu](zh-CN‐Features) · 🇮🇩 [id](zh-CN‐Features) · 🇮🇹 [it](zh-CN‐Features) · 🇯🇵 [ja](zh-CN‐Features) · 🇰🇷 [ko](zh-CN‐Features) · 🇮🇳 [mr](zh-CN‐Features) · 🇲🇾 [ms](zh-CN‐Features) · 🇳🇱 [nl](zh-CN‐Features) · 🇳🇴 [no](zh-CN‐Features) · 🇵🇭 [phi](zh-CN‐Features) · 🇵🇱 [pl](zh-CN‐Features) · 🇵🇹 [pt](zh-CN‐Features) · 🇧🇷 [pt-BR](zh-CN‐Features) · 🇷🇴 [ro](zh-CN‐Features) · 🇷🇺 [ru](zh-CN‐Features) · 🇸🇰 [sk](zh-CN‐Features) · 🇸🇪 [sv](zh-CN‐Features) · 🇰🇪 [sw](zh-CN‐Features) · 🇮🇳 [ta](zh-CN‐Features) · 🇮🇳 [te](zh-CN‐Features) · 🇹🇭 [th](zh-CN‐Features) · 🇹🇷 [tr](zh-CN‐Features) · 🇺🇦 [uk-UA](zh-CN‐Features) · 🇵🇰 [ur](zh-CN‐Features) · 🇻🇳 [vi](zh-CN‐Features) · 🇨🇳 [zh-CN](zh-CN‐Features)
 
 ---
 
@@ -113,7 +113,7 @@ Configurable via combo-level or global settings:
 - **Max Messages For Summary** — How much recent history to condense
 - **Summary Model** — Optional override model for generating the handoff summary
 
-Currently supports Codex account rotation. See [Context Relay documentation](features/context-relay.md).
+Currently supports Codex account rotation. See [Context Relay documentation](zh-CN‐Context-Relay).
 
 ---
 
@@ -214,7 +214,7 @@ Key features:
 - Hardened Electron build packaging — symlinked `node_modules` in the standalone bundle is detected and rejected before packaging, preventing runtime dependency on the build machine (v2.5.5+)
 - **Graceful shutdown** — Electron `before-quit` shuts down Next.js cleanly, preventing SQLite WAL database locks (v3.6.2+)
 
-📖 See [`electron/README.md`](../electron/README.md) for full documentation.
+📖 See [`electron/README.md`](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/zh-CN/docs/electron/README.md) for full documentation.
 
 ---
 

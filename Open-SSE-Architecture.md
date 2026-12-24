@@ -555,10 +555,10 @@ The routing engine has strict performance budgets:
 
 ## See Also
 
-- [ARCHITECTURE.md](../architecture/ARCHITECTURE.md) — high-level architecture
-- [CODEBASE_DOCUMENTATION.md](../architecture/CODEBASE_DOCUMENTATION.md) — engineering reference
-- [REPOSITORY_MAP.md](../architecture/REPOSITORY_MAP.md) — directory-by-directory
-- [AUTO-COMBO.md](../routing/AUTO-COMBO.md) — 9-factor scoring
-- [MCP-SERVER.md](./MCP-SERVER.md) — MCP server
-- [A2A-SERVER.md](./A2A-SERVER.md) — A2A server
+- [ARCHITECTURE.md](Architecture) — high-level architecture
+- [CODEBASE_DOCUMENTATION.md](Codebase-Documentation) — engineering reference
+- [REPOSITORY_MAP.md](Repository-Map) — directory-by-directory
+- [AUTO-COMBO.md](Auto-Combo) — 9-factor scoring
+- [MCP-SERVER.md](MCP-Server) — MCP server
+- [A2A-SERVER.md](A2A-Server) — A2A server
 - Source: `open-sse/` (400+ files, ~143K LOC)

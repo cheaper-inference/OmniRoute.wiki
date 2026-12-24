@@ -273,12 +273,12 @@ or run the daemon yourself (`sudo systemctl start tailscaled`).
 
 ## See also
 
-- [PROXY_GUIDE.md](./PROXY_GUIDE.md) — outbound proxy (1proxy, SOCKS5, HTTP) for
+- [PROXY_GUIDE.md](Proxy-Guide) — outbound proxy (1proxy, SOCKS5, HTTP) for
   egress traffic.
-- [ENVIRONMENT.md](../reference/ENVIRONMENT.md) — full list of env vars including
+- [ENVIRONMENT.md](Environment) — full list of env vars including
   `NEXT_PUBLIC_BASE_URL`.
-- [FLY_IO_DEPLOYMENT_GUIDE.md](./FLY_IO_DEPLOYMENT_GUIDE.md),
-  [DOCKER_GUIDE.md](../guides/DOCKER_GUIDE.md) — alternatives to tunneling for stable
+- [FLY_IO_DEPLOYMENT_GUIDE.md](Fly-io-Deployment-Guide),
+  [DOCKER_GUIDE.md](Docker-Guide) — alternatives to tunneling for stable
   public hosting.
 - Source: `src/lib/{cloudflaredTunnel,ngrokTunnel,tailscaleTunnel}.ts`,
   `src/app/api/tunnels/`.

@@ -3,7 +3,7 @@
 
 # 📖 Setup Guide — OmniRoute
 
-> Complete setup reference for OmniRoute. For the quick version, see the [Quick Start in README](../README.md#-quick-start).
+> Complete setup reference for OmniRoute. For the quick version, see the [Quick Start in README](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/README.md#-quick-start).
 
 ## Table of Contents
 
@@ -58,7 +58,7 @@ PORT=20128 DASHBOARD_PORT=20129 NEXT_PUBLIC_BASE_URL=http://localhost:20129 npm 
 
 ### Docker
 
-See the [Docker Guide](./DOCKER_GUIDE.md) for complete Docker setup including Compose profiles and Caddy HTTPS.
+See the [Docker Guide](Docker-Guide) for complete Docker setup including Compose profiles and Caddy HTTPS.
 
 ### Desktop App (Electron)
 
@@ -73,7 +73,7 @@ npm run electron:build:linux  # Linux (AppImage + deb + rpm)
 npm run electron:smoke:packaged  # Smoke-test packaged build
 ```
 
-Releases of the desktop installers are attached to GitHub Releases. For the full Electron deep-dive (signing, IPC bridge, distros), see [`ELECTRON_GUIDE.md`](./ELECTRON_GUIDE.md) _(criado em fase posterior)_.
+Releases of the desktop installers are attached to GitHub Releases. For the full Electron deep-dive (signing, IPC bridge, distros), see [`ELECTRON_GUIDE.md`](Electron-Guide) _(criado em fase posterior)_.
 
 ### Headless server (CI/automation)
 
@@ -161,7 +161,7 @@ Ollama Tags URL: http://localhost:20128/api/v1/vscode/YOUR_KEY/api/tags
 
 Works with Claude Code, Codex CLI, Gemini CLI, Cursor, Cline, OpenClaw, OpenCode, and OpenAI-compatible SDKs.
 
-For detailed per-tool configuration (Claude Code, Codex CLI, Cursor, Cline, OpenClaw, Kilo Code, Copilot, and more), see the dedicated **[CLI Tools Guide](../reference/CLI-TOOLS.md)**.
+For detailed per-tool configuration (Claude Code, Codex CLI, Cursor, Cline, OpenClaw, Kilo Code, Copilot, and more), see the dedicated **[CLI Tools Guide](CLI-Tools)**.
 
 ---
 
@@ -213,7 +213,7 @@ Add to your MCP settings:
 }
 ```
 
-**Full MCP documentation:** [MCP Server README](../../open-sse/mcp-server/README.md) — 87 tools, IDE configs, Python/TS/Go clients.
+**Full MCP documentation:** [MCP Server README](https://github.com/cheaper-inference/OmniRoute/blob/main/open-sse/mcp-server/README.md) — 87 tools, IDE configs, Python/TS/Go clients.
 
 ### A2A Setup (Agent-to-Agent Protocol)
 
@@ -231,7 +231,7 @@ curl -X POST http://localhost:20128/a2a \
   -d '{"jsonrpc":"2.0","id":"quickstart","method":"message/send","params":{"skill":"quota-management","messages":[{"role":"user","content":"Give me a short quota summary."}]}}'
 ```
 
-**Full A2A documentation:** [A2A Server README](../../src/lib/a2a/README.md) — JSON-RPC 2.0, skills, streaming, task lifecycle.
+**Full A2A documentation:** [A2A Server README](https://github.com/cheaper-inference/OmniRoute/blob/main/src/lib/a2a/README.md) — JSON-RPC 2.0, skills, streaming, task lifecycle.
 
 ---
 
@@ -385,4 +385,4 @@ post_install() {
 | `npm run uninstall`      | Removes the system app but **keeps your DB and configurations** in `~/.omniroute`.  |
 | `npm run uninstall:full` | Removes the app AND permanently **erases all configurations, keys, and databases**. |
 
-> For detailed uninstall instructions across all methods, see [UNINSTALL.md](./UNINSTALL.md).
+> For detailed uninstall instructions across all methods, see [UNINSTALL.md](Uninstall).

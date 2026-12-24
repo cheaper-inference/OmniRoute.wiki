@@ -116,7 +116,7 @@ Otherwise a single `ANTHROPIC_MODEL` (what profiles set) is used for everything.
 ## Remote mode
 
 Once you've run `omniroute connect <host>` (see
-[Remote Mode](./REMOTE-MODE.md)), `omniroute launch` and `omniroute setup-claude`
+[Remote Mode](Remote-Mode)), `omniroute launch` and `omniroute setup-claude`
 automatically target that remote server and use its scoped access token — no
 extra flags needed. Override per-invocation with `--remote` / `--api-key`.
 

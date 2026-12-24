@@ -56,11 +56,11 @@ curl -i \
   https://your-public-host.example/api/mcp/stream
 ```
 
-A non-manage key (or no Bearer) returns `403 LOCAL_ONLY`. The sibling prefix `/api/cli-tools/runtime/*` is intentionally NOT bypassable — see [Route Guard Tiers — Manage-scope carve-out](../security/ROUTE_GUARD_TIERS.md#manage-scope-carve-out).
+A non-manage key (or no Bearer) returns `403 LOCAL_ONLY`. The sibling prefix `/api/cli-tools/runtime/*` is intentionally NOT bypassable — see [Route Guard Tiers — Manage-scope carve-out](Route-Guard-Tiers#manage-scope-carve-out).
 
 ## IDE Configuration
 
-See [MCP Client Configuration](../guides/SETUP_GUIDE.md#mcp-client-configuration) for Claude Desktop,
+See [MCP Client Configuration](Setup-Guide#mcp-client-configuration) for Claude Desktop,
 Cursor, Cline, and compatible MCP client setup.
 
 ---
@@ -138,9 +138,9 @@ Key behaviors:
 
 Configuration: `compression.mcpAccessibility` in global settings (migration 056).
 Implementation: `open-sse/services/compression/engines/mcpAccessibility/`.
-Full docs: [Compression Engines — MCP Accessibility Tree Filter](../compression/COMPRESSION_ENGINES.md#mcp-accessibility-tree-filter).
+Full docs: [Compression Engines — MCP Accessibility Tree Filter](Compression-Engines#mcp-accessibility-tree-filter).
 
-See [Compression Engines](../compression/COMPRESSION_ENGINES.md) and [RTK Compression](../compression/RTK_COMPRESSION.md) for
+See [Compression Engines](Compression-Engines) and [RTK Compression](RTK-Compression) for
 the runtime compression model behind these tools.
 
 ## 1Proxy Tools (3)
@@ -210,7 +210,7 @@ Defined in `open-sse/mcp-server/tools/agentSkillTools.ts`. Backed by `src/lib/ag
 | `omniroute_agent_skills_get`       | `read:catalog` | Get full metadata + SKILL.md content for a single skill by canonical `id`                                        |
 | `omniroute_agent_skills_coverage`  | `read:catalog` | Coverage stats: how many of the 22 API and 20 CLI skills have SKILL.md files on the filesystem vs catalog totals |
 
-See [AGENT-SKILLS.md](./AGENT-SKILLS.md) for the full catalog and how external agents consume it.
+See [AGENT-SKILLS.md](Agent-Skills) for the full catalog and how external agents consume it.
 
 ## Related Frameworks (v3.8.0)
 
@@ -227,7 +227,7 @@ their own REST surface (`/api/v1/agents/*`) and are **not** part of the MCP tool
 
 - Implementation: `src/lib/cloudAgent/` (`registry.ts`, `agents/codex-cloud.ts`, `agents/devin.ts`, `agents/jules.ts`).
 - Lifecycle: `createTask`, `getStatus`, `approvePlan`, `sendMessage`, `listSources`.
-- Documentation: [docs/frameworks/CLOUD_AGENT.md](./CLOUD_AGENT.md).
+- Documentation: [docs/frameworks/CLOUD_AGENT.md](Cloud-Agent).
 
 ### Guardrails
 
@@ -236,7 +236,7 @@ applied inside the chat pipeline. They run before the MCP tool/route layer is re
 and emit structured violations to the audit pipeline; they are not invoked as MCP tools.
 
 - Implementation: `src/lib/guardrails/`.
-- Documentation: [docs/security/GUARDRAILS.md](../security/GUARDRAILS.md).
+- Documentation: [docs/security/GUARDRAILS.md](Guardrails).
 
 When debugging an MCP call that appears blocked, check both the MCP audit log
 (`scope_denied:*` entries) and the guardrails audit trail — a request may be rejected by

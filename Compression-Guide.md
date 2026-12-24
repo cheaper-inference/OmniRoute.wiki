@@ -3,7 +3,7 @@
 
 # 🗜️ Prompt Compression Guide — OmniRoute
 
-> Save 15-95% on eligible context automatically. For a quick overview, see the [README Compression section](../README.md#%EF%B8%8F-prompt-compression--save-15-95-eligible-tokens-automatically).
+> Save 15-95% on eligible context automatically. For a quick overview, see the [README Compression section](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/README.md#%EF%B8%8F-prompt-compression--save-15-95-eligible-tokens-automatically).
 
 ## Overview
 
@@ -470,10 +470,10 @@ This is useful for:
 
 ## See Also
 
-- [Environment Config](../reference/ENVIRONMENT.md) — Compression environment variables
-- [Architecture Guide](../architecture/ARCHITECTURE.md) — Compression pipeline internals
-- [User Guide](../guides/USER_GUIDE.md) — Getting started with compression
-- [RTK Compression](./RTK_COMPRESSION.md) — RTK filters, trust model, verify gate, raw-output recovery
-- [Compression Engines](./COMPRESSION_ENGINES.md) — Caveman, RTK, stacked, APIs, MCP, dashboard
-- [Compression Rules Format](./COMPRESSION_RULES_FORMAT.md) — JSON rule-pack format
-- [Compression Language Packs](./COMPRESSION_LANGUAGE_PACKS.md) — Language-specific Caveman rules
+- [Environment Config](Environment) — Compression environment variables
+- [Architecture Guide](Architecture) — Compression pipeline internals
+- [User Guide](User-Guide) — Getting started with compression
+- [RTK Compression](RTK-Compression) — RTK filters, trust model, verify gate, raw-output recovery
+- [Compression Engines](Compression-Engines) — Caveman, RTK, stacked, APIs, MCP, dashboard
+- [Compression Rules Format](Compression-Rules-Format) — JSON rule-pack format
+- [Compression Language Packs](Compression-Language-Packs) — Language-specific Caveman rules

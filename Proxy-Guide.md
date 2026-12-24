@@ -476,7 +476,7 @@ curl -X PUT "http://localhost:20128/api/upstream-proxy/openai" \
 
 ### Tunnels API
 
-For exposing your OmniRoute instance to the public internet (Cloudflare/ngrok/Tailscale) instead of routing outbound through a proxy, see [TUNNELS_GUIDE.md](./TUNNELS_GUIDE.md). The tunnel REST API lives under `/api/tunnels/{cloudflared,ngrok,tailscale}/*` and is orthogonal to the outbound proxy chain documented above.
+For exposing your OmniRoute instance to the public internet (Cloudflare/ngrok/Tailscale) instead of routing outbound through a proxy, see [TUNNELS_GUIDE.md](Tunnels-Guide). The tunnel REST API lives under `/api/tunnels/{cloudflared,ngrok,tailscale}/*` and is orthogonal to the outbound proxy chain documented above.
 
 ### 1proxy API
 
@@ -815,6 +815,6 @@ The proxy is **not deleted** — it's marked unhealthy and won't be selected unt
 
 > 📖 **Related documentation:**
 >
-> - [User Guide](../guides/USER_GUIDE.md) — General setup and configuration
-> - [API Reference](../reference/API_REFERENCE.md) — Full API documentation
-> - [Environment Config](../reference/ENVIRONMENT.md) — All environment variables
+> - [User Guide](User-Guide) — General setup and configuration
+> - [API Reference](API-Reference) — Full API documentation
+> - [Environment Config](Environment) — All environment variables

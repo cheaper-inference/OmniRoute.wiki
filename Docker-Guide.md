@@ -3,7 +3,7 @@
 
 # 🐳 Docker Guide — OmniRoute
 
-> Complete Docker deployment reference. For a quick start, see the [README Docker section](../README.md#-docker).
+> Complete Docker deployment reference. For a quick start, see the [README Docker section](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/README.md#-docker).
 
 ## Table of Contents
 
@@ -160,7 +160,7 @@ Memory behavior in Docker:
 
 ## Critical Environment Variables
 
-Beyond the defaults documented in [ENVIRONMENT.md](../reference/ENVIRONMENT.md), the following variables matter most when running under Docker:
+Beyond the defaults documented in [ENVIRONMENT.md](Environment), the following variables matter most when running under Docker:
 
 | Variable                      | Purpose                                                                                             | Default                  |
 | ----------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------ |
@@ -235,6 +235,6 @@ Multi-platform manifest: `linux/amd64` + `linux/arm64` native (Apple Silicon, AW
 
 ## See Also
 
-- [VM Deployment Guide](../ops/VM_DEPLOYMENT_GUIDE.md) — VM + nginx + Cloudflare setup
-- [Fly.io Deployment Guide](../ops/FLY_IO_DEPLOYMENT_GUIDE.md) — Deploy to Fly.io
-- [Environment Config](../reference/ENVIRONMENT.md) — Complete `.env` reference
+- [VM Deployment Guide](VM-Deployment-Guide) — VM + nginx + Cloudflare setup
+- [Fly.io Deployment Guide](Fly-io-Deployment-Guide) — Deploy to Fly.io
+- [Environment Config](Environment) — Complete `.env` reference

@@ -39,7 +39,7 @@ runtime compression, stacked mode, tests, and future engines use the same execut
 ### MCP description compression (related)
 
 A separate registry compresses MCP tool description metadata at registry-level — see
-`open-sse/mcp-server/descriptionCompressor.ts` and [MCP-SERVER.md](../frameworks/MCP-SERVER.md). It reuses
+`open-sse/mcp-server/descriptionCompressor.ts` and [MCP-SERVER.md](MCP-Server). It reuses
 Caveman rules but operates on tool metadata, not request payloads.
 
 ## Caveman
@@ -78,7 +78,7 @@ RTK mode focuses on command and tool output:
 The dashboard surface is `Dashboard -> Context & Cache -> RTK`.
 
 Operational details for custom filters, trust, verify, and raw-output recovery live in
-[`RTK_COMPRESSION.md`](./RTK_COMPRESSION.md).
+[`RTK_COMPRESSION.md`](RTK-Compression).
 
 RTK upstream reports `60-90%` savings for command-output compression. Its README example shows a
 30-minute Claude Code session going from `~118,000` tokens to `~23,900`, or `79.7%` saved.

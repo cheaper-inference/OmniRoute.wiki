@@ -2,7 +2,7 @@
 
 # API Reference (עברית)
 
-🌐 **Languages:** 🇺🇸 [English](../../../../docs/API_REFERENCE.md) · 🇸🇦 [ar](../../ar/docs/API_REFERENCE.md) · 🇧🇬 [bg](../../bg/docs/API_REFERENCE.md) · 🇧🇩 [bn](../../bn/docs/API_REFERENCE.md) · 🇨🇿 [cs](../../cs/docs/API_REFERENCE.md) · 🇩🇰 [da](../../da/docs/API_REFERENCE.md) · 🇩🇪 [de](../../de/docs/API_REFERENCE.md) · 🇪🇸 [es](../../es/docs/API_REFERENCE.md) · 🇮🇷 [fa](../../fa/docs/API_REFERENCE.md) · 🇫🇮 [fi](../../fi/docs/API_REFERENCE.md) · 🇫🇷 [fr](../../fr/docs/API_REFERENCE.md) · 🇮🇳 [gu](../../gu/docs/API_REFERENCE.md) · 🇮🇱 [he](../../he/docs/API_REFERENCE.md) · 🇮🇳 [hi](../../hi/docs/API_REFERENCE.md) · 🇭🇺 [hu](../../hu/docs/API_REFERENCE.md) · 🇮🇩 [id](../../id/docs/API_REFERENCE.md) · 🇮🇹 [it](../../it/docs/API_REFERENCE.md) · 🇯🇵 [ja](../../ja/docs/API_REFERENCE.md) · 🇰🇷 [ko](../../ko/docs/API_REFERENCE.md) · 🇮🇳 [mr](../../mr/docs/API_REFERENCE.md) · 🇲🇾 [ms](../../ms/docs/API_REFERENCE.md) · 🇳🇱 [nl](../../nl/docs/API_REFERENCE.md) · 🇳🇴 [no](../../no/docs/API_REFERENCE.md) · 🇵🇭 [phi](../../phi/docs/API_REFERENCE.md) · 🇵🇱 [pl](../../pl/docs/API_REFERENCE.md) · 🇵🇹 [pt](../../pt/docs/API_REFERENCE.md) · 🇧🇷 [pt-BR](../../pt-BR/docs/API_REFERENCE.md) · 🇷🇴 [ro](../../ro/docs/API_REFERENCE.md) · 🇷🇺 [ru](../../ru/docs/API_REFERENCE.md) · 🇸🇰 [sk](../../sk/docs/API_REFERENCE.md) · 🇸🇪 [sv](../../sv/docs/API_REFERENCE.md) · 🇰🇪 [sw](../../sw/docs/API_REFERENCE.md) · 🇮🇳 [ta](../../ta/docs/API_REFERENCE.md) · 🇮🇳 [te](../../te/docs/API_REFERENCE.md) · 🇹🇭 [th](../../th/docs/API_REFERENCE.md) · 🇹🇷 [tr](../../tr/docs/API_REFERENCE.md) · 🇺🇦 [uk-UA](../../uk-UA/docs/API_REFERENCE.md) · 🇵🇰 [ur](../../ur/docs/API_REFERENCE.md) · 🇻🇳 [vi](../../vi/docs/API_REFERENCE.md) · 🇨🇳 [zh-CN](../../zh-CN/docs/API_REFERENCE.md)
+🌐 **Languages:** 🇺🇸 [English](he‐API-Reference) · 🇸🇦 [ar](he‐API-Reference) · 🇧🇬 [bg](he‐API-Reference) · 🇧🇩 [bn](he‐API-Reference) · 🇨🇿 [cs](he‐API-Reference) · 🇩🇰 [da](he‐API-Reference) · 🇩🇪 [de](he‐API-Reference) · 🇪🇸 [es](he‐API-Reference) · 🇮🇷 [fa](he‐API-Reference) · 🇫🇮 [fi](he‐API-Reference) · 🇫🇷 [fr](he‐API-Reference) · 🇮🇳 [gu](he‐API-Reference) · 🇮🇱 [he](he‐API-Reference) · 🇮🇳 [hi](he‐API-Reference) · 🇭🇺 [hu](he‐API-Reference) · 🇮🇩 [id](he‐API-Reference) · 🇮🇹 [it](he‐API-Reference) · 🇯🇵 [ja](he‐API-Reference) · 🇰🇷 [ko](he‐API-Reference) · 🇮🇳 [mr](he‐API-Reference) · 🇲🇾 [ms](he‐API-Reference) · 🇳🇱 [nl](he‐API-Reference) · 🇳🇴 [no](he‐API-Reference) · 🇵🇭 [phi](he‐API-Reference) · 🇵🇱 [pl](he‐API-Reference) · 🇵🇹 [pt](he‐API-Reference) · 🇧🇷 [pt-BR](he‐API-Reference) · 🇷🇴 [ro](he‐API-Reference) · 🇷🇺 [ru](he‐API-Reference) · 🇸🇰 [sk](he‐API-Reference) · 🇸🇪 [sv](he‐API-Reference) · 🇰🇪 [sw](he‐API-Reference) · 🇮🇳 [ta](he‐API-Reference) · 🇮🇳 [te](he‐API-Reference) · 🇹🇭 [th](he‐API-Reference) · 🇹🇷 [tr](he‐API-Reference) · 🇺🇦 [uk-UA](he‐API-Reference) · 🇵🇰 [ur](he‐API-Reference) · 🇻🇳 [vi](he‐API-Reference) · 🇨🇳 [zh-CN](he‐API-Reference)
 
 ---
 
@@ -459,7 +459,7 @@ Content-Type: application/json
 8. Usage/logging recorded
 9. Fallback applies on errors according to combo rules
 
-Full architecture reference: [`ARCHITECTURE.md`](ARCHITECTURE.md)
+Full architecture reference: [`ARCHITECTURE.md`](he‐Architecture)
 
 ---
 

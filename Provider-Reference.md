@@ -310,6 +310,6 @@ Use the dashboard at `/dashboard/providers` to enable, configure, and test each 
 
 ## See Also
 
-- [FREE_TIERS.md](./FREE_TIERS.md) — curated free-tier guide
-- [USER_GUIDE.md](../guides/USER_GUIDE.md) — provider setup walkthrough
-- [ARCHITECTURE.md](../architecture/ARCHITECTURE.md) — overall architecture
+- [FREE_TIERS.md](Free-Tiers) — curated free-tier guide
+- [USER_GUIDE.md](User-Guide) — provider setup walkthrough
+- [ARCHITECTURE.md](Architecture) — overall architecture

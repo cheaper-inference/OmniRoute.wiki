@@ -692,7 +692,7 @@ service without touching client code:
    signature in the `x-omniroute-feed-signature` response header.
 3. Set `RADAR_FEED_URL` to the new base URL and `RADAR_FEED_PUBKEY` to the matching
    public key (base64-DER SPKI or PEM) — see the
-   [env var reference](../reference/ENVIRONMENT.md#27-radar-feed-self-hosting).
+   [env var reference](Environment#27-radar-feed-self-hosting).
 4. Enable `RADAR_ENABLED` and opt in via `POST /api/radar/settings`
    (`{ optIn: true }`).
 
@@ -728,7 +728,7 @@ local snapshot.
 
 ## Related docs
 
-- [`docs/security/ERROR_SANITIZATION.md`](../security/ERROR_SANITIZATION.md) — the
+- [`docs/security/ERROR_SANITIZATION.md`](Error-Sanitization) — the
   error-response pattern the `/api/radar/*` routes follow.
-- [`docs/reference/ENVIRONMENT.md`](../reference/ENVIRONMENT.md#27-radar-feed-self-hosting)
+- [`docs/reference/ENVIRONMENT.md`](Environment#27-radar-feed-self-hosting)
   — `RADAR_FEED_URL` / `RADAR_FEED_PUBKEY` reference.

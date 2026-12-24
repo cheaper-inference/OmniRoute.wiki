@@ -3,7 +3,7 @@
 
 # API Reference
 
-🌐 **Languages:** 🇺🇸 [English](./API_REFERENCE.md) | 🇧🇷 [Português (Brasil)](../i18n/pt-BR/docs/reference/API_REFERENCE.md) | 🇪🇸 [Español](../i18n/es/docs/reference/API_REFERENCE.md) | 🇫🇷 [Français](../i18n/fr/docs/reference/API_REFERENCE.md) | 🇮🇹 [Italiano](../i18n/it/docs/reference/API_REFERENCE.md) | 🇷🇺 [Русский](../i18n/ru/docs/reference/API_REFERENCE.md) | 🇨🇳 [中文 (简体)](../i18n/zh-CN/docs/reference/API_REFERENCE.md) | 🇩🇪 [Deutsch](../i18n/de/docs/reference/API_REFERENCE.md) | 🇮🇳 [हिन्दी](../i18n/in/docs/reference/API_REFERENCE.md) | 🇹🇭 [ไทย](../i18n/th/docs/reference/API_REFERENCE.md) | 🇺🇦 [Українська](../i18n/uk-UA/docs/reference/API_REFERENCE.md) | 🇸🇦 [العربية](../i18n/ar/docs/reference/API_REFERENCE.md) | 🇯🇵 [日本語](../i18n/ja/docs/reference/API_REFERENCE.md) | 🇻🇳 [Tiếng Việt](../i18n/vi/docs/reference/API_REFERENCE.md) | 🇧🇬 [Български](../i18n/bg/docs/reference/API_REFERENCE.md) | 🇩🇰 [Dansk](../i18n/da/docs/reference/API_REFERENCE.md) | 🇫🇮 [Suomi](../i18n/fi/docs/reference/API_REFERENCE.md) | 🇮🇱 [עברית](../i18n/he/docs/reference/API_REFERENCE.md) | 🇭🇺 [Magyar](../i18n/hu/docs/reference/API_REFERENCE.md) | 🇮🇩 [Bahasa Indonesia](../i18n/id/docs/reference/API_REFERENCE.md) | 🇰🇷 [한국어](../i18n/ko/docs/reference/API_REFERENCE.md) | 🇲🇾 [Bahasa Melayu](../i18n/ms/docs/reference/API_REFERENCE.md) | 🇳🇱 [Nederlands](../i18n/nl/docs/reference/API_REFERENCE.md) | 🇳🇴 [Norsk](../i18n/no/docs/reference/API_REFERENCE.md) | 🇵🇹 [Português (Portugal)](../i18n/pt/docs/reference/API_REFERENCE.md) | 🇷🇴 [Română](../i18n/ro/docs/reference/API_REFERENCE.md) | 🇵🇱 [Polski](../i18n/pl/docs/reference/API_REFERENCE.md) | 🇸🇰 [Slovenčina](../i18n/sk/docs/reference/API_REFERENCE.md) | 🇸🇪 [Svenska](../i18n/sv/docs/reference/API_REFERENCE.md) | 🇵🇭 [Filipino](../i18n/phi/docs/reference/API_REFERENCE.md) | 🇨🇿 [Čeština](../i18n/cs/docs/reference/API_REFERENCE.md)
+🌐 **Languages:** 🇺🇸 [English](API-Reference) | 🇧🇷 [Português (Brasil)](API-Reference) | 🇪🇸 [Español](API-Reference) | 🇫🇷 [Français](API-Reference) | 🇮🇹 [Italiano](API-Reference) | 🇷🇺 [Русский](API-Reference) | 🇨🇳 [中文 (简体)](API-Reference) | 🇩🇪 [Deutsch](API-Reference) | 🇮🇳 [हिन्दी](API-Reference) | 🇹🇭 [ไทย](API-Reference) | 🇺🇦 [Українська](API-Reference) | 🇸🇦 [العربية](API-Reference) | 🇯🇵 [日本語](API-Reference) | 🇻🇳 [Tiếng Việt](API-Reference) | 🇧🇬 [Български](API-Reference) | 🇩🇰 [Dansk](API-Reference) | 🇫🇮 [Suomi](API-Reference) | 🇮🇱 [עברית](API-Reference) | 🇭🇺 [Magyar](API-Reference) | 🇮🇩 [Bahasa Indonesia](API-Reference) | 🇰🇷 [한국어](API-Reference) | 🇲🇾 [Bahasa Melayu](API-Reference) | 🇳🇱 [Nederlands](API-Reference) | 🇳🇴 [Norsk](API-Reference) | 🇵🇹 [Português (Portugal)](API-Reference) | 🇷🇴 [Română](API-Reference) | 🇵🇱 [Polski](API-Reference) | 🇸🇰 [Slovenčina](API-Reference) | 🇸🇪 [Svenska](API-Reference) | 🇵🇭 [Filipino](API-Reference) | 🇨🇿 [Čeština](API-Reference)
 
 Complete reference for all OmniRoute API endpoints.
 
@@ -730,7 +730,7 @@ DELETE /api/usage/token-limits?id=tl-abc
 9. Usage, compression analytics, and request logs are recorded
 10. Fallback applies on errors according to combo rules
 
-Full architecture reference: [`ARCHITECTURE.md`](../architecture/ARCHITECTURE.md)
+Full architecture reference: [`ARCHITECTURE.md`](Architecture)
 
 ---
 
@@ -854,7 +854,7 @@ curl -X DELETE http://localhost:20128/api/resilience/model-cooldowns \
   -d '{"all":true}'
 ```
 
-Full conceptual reference and breaker defaults: see [`CLAUDE.md`](../../CLAUDE.md) → "Resilience Runtime State".
+Full conceptual reference and breaker defaults: see [`CLAUDE.md`](https://github.com/cheaper-inference/OmniRoute/blob/main/CLAUDE.md) → "Resilience Runtime State".
 
 ---
 
@@ -1035,7 +1035,7 @@ registration.
 **Auth:** Requires management session (dashboard `auth_token` cookie) or a
 management-scoped API key.
 
-See [ACP Framework](../frameworks/ACP.md) for full details.
+See [ACP Framework](ACP) for full details.
 
 ---
 
@@ -1152,7 +1152,7 @@ Admin-only endpoints for operational management.
 ## CLI Tools Management
 
 Manage CLI tools that integrate with OmniRoute (antigravity, chipotle, commandCode,
-devin-cli, etc.). See [Provider Reference](./PROVIDER_REFERENCE.md) for the full list.
+devin-cli, etc.). See [Provider Reference](Provider-Reference) for the full list.
 
 | Method | Path                              | Description                                                                                  |
 | ------ | --------------------------------- | -------------------------------------------------------------------------------------------- |
@@ -1240,7 +1240,7 @@ Manage webhook subscriptions for events.
 
 **Auth:** Requires management session.
 
-See [Webhooks Framework](../frameworks/WEBHOOKS.md) for full event types.
+See [Webhooks Framework](Webhooks) for full event types.
 
 ---
 
@@ -1259,7 +1259,7 @@ Manage Skills (the agentic extensions framework).
 
 **Auth:** Requires management session or management-scoped API key.
 
-See [Skills Framework](../frameworks/SKILLS.md) for full details.
+See [Skills Framework](Skills) for full details.
 
 ---
 
@@ -1279,13 +1279,13 @@ Manage OmniRoute plugins (third-party extensions).
 
 **Auth:** Requires management session.
 
-See [Plugins Framework](../plugins/PLUGIN_SDK.md) for full details.
+See [Plugins Framework](Plugin-SDK) for full details.
 
 ---
 
 ## Shadow Routing
 
-Shadow / A-B comparison of providers is **not a standalone REST surface** — it is configured through combo routing (see [Auto-Combo](../routing/AUTO-COMBO.md)). Per-combo comparison metrics are served by `GET /api/combos/metrics`.
+Shadow / A-B comparison of providers is **not a standalone REST surface** — it is configured through combo routing (see [Auto-Combo](Auto-Combo)). Per-combo comparison metrics are served by `GET /api/combos/metrics`.
 
 ---
 
@@ -1300,7 +1300,7 @@ Inspect the runtime guardrails (PII detection, prompt injection detection, visio
 
 **Auth:** Requires management session.
 
-See [Security > Guardrails](../security/GUARDRAILS.md) for full details.
+See [Security > Guardrails](Guardrails) for full details.
 
 ---
 

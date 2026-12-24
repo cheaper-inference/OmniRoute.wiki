@@ -81,6 +81,6 @@ Value is stored under settings key `thinkingBudget` and hydrated at process star
 
 ## Related docs
 
-- [REASONING_REPLAY.md](../routing/REASONING_REPLAY.md) — multi-turn `reasoning_content` cache
-- [USER_GUIDE.md](./USER_GUIDE.md) — Settings dashboard tabs
-- [API_REFERENCE.md](../reference/API_REFERENCE.md) — settings endpoints
+- [REASONING_REPLAY.md](Reasoning-Replay) — multi-turn `reasoning_content` cache
+- [USER_GUIDE.md](User-Guide) — Settings dashboard tabs
+- [API_REFERENCE.md](API-Reference) — settings endpoints

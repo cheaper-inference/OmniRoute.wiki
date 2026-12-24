@@ -7,7 +7,7 @@ AgentBridge is OmniRoute's MITM (Man-in-the-Middle) proxy that intercepts HTTPS 
 
 **Dashboard location:** `/dashboard/tools/agent-bridge`
 **Sidebar group:** Tools (after Cloud Agents)
-**See also:** [`TRAFFIC_INSPECTOR.md`](./TRAFFIC_INSPECTOR.md) — monitor all intercepted traffic in real-time.
+**See also:** [`TRAFFIC_INSPECTOR.md`](Traffic-Inspector) — monitor all intercepted traffic in real-time.
 
 ---
 
@@ -21,7 +21,7 @@ This means you can:
 
 - **Reroute any agent to any provider**: Copilot talking to OpenAI? Redirect it to Anthropic Claude, Gemini, or any of OmniRoute's 226+ providers.
 - **Apply model mappings**: `gemini-3-flash` → `claude-sonnet-4.7` transparently at the handler level.
-- **Observe all agent traffic**: every intercepted request is published to the [Traffic Inspector](./TRAFFIC_INSPECTOR.md).
+- **Observe all agent traffic**: every intercepted request is published to the [Traffic Inspector](Traffic-Inspector).
 - **Apply OmniRoute resilience**: combo routing, circuit breakers, fallbacks, and cost tracking work for IDE agent traffic too.
 
 ### Positioning vs. the market
@@ -100,7 +100,7 @@ export abstract class MitmHandlerBase {
 }
 ```
 
-Each handler calls `hookBufferStart()` before proxying and `hookBufferUpdate()` when complete. These push `InterceptedRequest` entries into `globalTrafficBuffer` (see [Traffic Inspector](./TRAFFIC_INSPECTOR.md) §4).
+Each handler calls `hookBufferStart()` before proxying and `hookBufferUpdate()` when complete. These push `InterceptedRequest` entries into `globalTrafficBuffer` (see [Traffic Inspector](Traffic-Inspector) §4).
 
 ### 2.4 Targets registry (`src/mitm/targets/`)
 

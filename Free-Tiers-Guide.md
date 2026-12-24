@@ -267,7 +267,7 @@ No catch! Providers offer free tiers to attract users. OmniRoute just makes it e
 
 ## What's Next?
 
-- **[Auto-Combo Guide](./AUTO-COMBO-GUIDE.md)** — Let OmniRoute pick the best AI for you
-- **[Providers Guide](./PROVIDERS-GUIDE.md)** — Connect more providers
-- **[Troubleshooting](./TROUBLESHOOTING.md)** — Fix common issues
-- **[Free Tiers Reference](../reference/FREE_TIERS.md)** — Full list of free tiers
+- **[Auto-Combo Guide](Auto-Combo-Guide)** — Let OmniRoute pick the best AI for you
+- **[Providers Guide](Providers-Guide)** — Connect more providers
+- **[Troubleshooting](Troubleshooting)** — Fix common issues
+- **[Free Tiers Reference](Free-Tiers)** — Full list of free tiers

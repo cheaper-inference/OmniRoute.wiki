@@ -34,7 +34,7 @@ A boolean flag is considered **enabled** when its effective value is `"true"`,
 
 > [!NOTE]
 > Most flags also have a matching environment variable of the **same name**
-> documented in [`ENVIRONMENT.md`](./ENVIRONMENT.md). The flag's DB override
+> documented in [`ENVIRONMENT.md`](Environment). The flag's DB override
 > takes precedence over that environment variable. A flag with
 > `requiresRestart: true` is persisted immediately but only re-read at process
 > startup — toggling it surfaces a **"Restart Server"** banner in the dashboard.
@@ -220,7 +220,7 @@ fail. (Surfaced as a dashboard toggle in PRs #3741 / #3752.)
 
 ## See Also
 
-- [Environment Variables Reference](./ENVIRONMENT.md) — most flags have a
+- [Environment Variables Reference](Environment) — most flags have a
   same-named environment variable documented there (the DB override takes
   precedence over it).
 - [`src/shared/constants/featureFlagDefinitions.ts`](../../src/shared/constants/featureFlagDefinitions.ts)

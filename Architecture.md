@@ -3,7 +3,7 @@
 
 # OmniRoute Architecture
 
-🌐 **Languages:** 🇺🇸 [English](./ARCHITECTURE.md) | 🇧🇷 [Português (Brasil)](../i18n/pt-BR/docs/architecture/ARCHITECTURE.md) | 🇪🇸 [Español](../i18n/es/docs/architecture/ARCHITECTURE.md) | 🇫🇷 [Français](../i18n/fr/docs/architecture/ARCHITECTURE.md) | 🇮🇹 [Italiano](../i18n/it/docs/architecture/ARCHITECTURE.md) | 🇷🇺 [Русский](../i18n/ru/docs/architecture/ARCHITECTURE.md) | 🇨🇳 [中文 (简体)](../i18n/zh-CN/docs/architecture/ARCHITECTURE.md) | 🇩🇪 [Deutsch](../i18n/de/docs/architecture/ARCHITECTURE.md) | 🇮🇳 [हिन्दी](../i18n/in/docs/architecture/ARCHITECTURE.md) | 🇹🇭 [ไทย](../i18n/th/docs/architecture/ARCHITECTURE.md) | 🇺🇦 [Українська](../i18n/uk-UA/docs/architecture/ARCHITECTURE.md) | 🇸🇦 [العربية](../i18n/ar/docs/architecture/ARCHITECTURE.md) | 🇯🇵 [日本語](../i18n/ja/docs/architecture/ARCHITECTURE.md) | 🇻🇳 [Tiếng Việt](../i18n/vi/docs/architecture/ARCHITECTURE.md) | 🇧🇬 [Български](../i18n/bg/docs/architecture/ARCHITECTURE.md) | 🇩🇰 [Dansk](../i18n/da/docs/architecture/ARCHITECTURE.md) | 🇫🇮 [Suomi](../i18n/fi/docs/architecture/ARCHITECTURE.md) | 🇮🇱 [עברית](../i18n/he/docs/architecture/ARCHITECTURE.md) | 🇭🇺 [Magyar](../i18n/hu/docs/architecture/ARCHITECTURE.md) | 🇮🇩 [Bahasa Indonesia](../i18n/id/docs/architecture/ARCHITECTURE.md) | 🇰🇷 [한국어](../i18n/ko/docs/architecture/ARCHITECTURE.md) | 🇲🇾 [Bahasa Melayu](../i18n/ms/docs/architecture/ARCHITECTURE.md) | 🇳🇱 [Nederlands](../i18n/nl/docs/architecture/ARCHITECTURE.md) | 🇳🇴 [Norsk](../i18n/no/docs/architecture/ARCHITECTURE.md) | 🇵🇹 [Português (Portugal)](../i18n/pt/docs/architecture/ARCHITECTURE.md) | 🇷🇴 [Română](../i18n/ro/docs/architecture/ARCHITECTURE.md) | 🇵🇱 [Polski](../i18n/pl/docs/architecture/ARCHITECTURE.md) | 🇸🇰 [Slovenčina](../i18n/sk/docs/architecture/ARCHITECTURE.md) | 🇸🇪 [Svenska](../i18n/sv/docs/architecture/ARCHITECTURE.md) | 🇵🇭 [Filipino](../i18n/phi/docs/architecture/ARCHITECTURE.md) | 🇨🇿 [Čeština](../i18n/cs/docs/architecture/ARCHITECTURE.md)
+🌐 **Languages:** 🇺🇸 [English](Architecture) | 🇧🇷 [Português (Brasil)](Architecture) | 🇪🇸 [Español](Architecture) | 🇫🇷 [Français](Architecture) | 🇮🇹 [Italiano](Architecture) | 🇷🇺 [Русский](Architecture) | 🇨🇳 [中文 (简体)](Architecture) | 🇩🇪 [Deutsch](Architecture) | 🇮🇳 [हिन्दी](Architecture) | 🇹🇭 [ไทย](Architecture) | 🇺🇦 [Українська](Architecture) | 🇸🇦 [العربية](Architecture) | 🇯🇵 [日本語](Architecture) | 🇻🇳 [Tiếng Việt](Architecture) | 🇧🇬 [Български](Architecture) | 🇩🇰 [Dansk](Architecture) | 🇫🇮 [Suomi](Architecture) | 🇮🇱 [עברית](Architecture) | 🇭🇺 [Magyar](Architecture) | 🇮🇩 [Bahasa Indonesia](Architecture) | 🇰🇷 [한국어](Architecture) | 🇲🇾 [Bahasa Melayu](Architecture) | 🇳🇱 [Nederlands](Architecture) | 🇳🇴 [Norsk](Architecture) | 🇵🇹 [Português (Portugal)](Architecture) | 🇷🇴 [Română](Architecture) | 🇵🇱 [Polski](Architecture) | 🇸🇰 [Slovenčina](Architecture) | 🇸🇪 [Svenska](Architecture) | 🇵🇭 [Filipino](Architecture) | 🇨🇿 [Čeština](Architecture)
 
 _Last updated: 2026-05-13_
 
@@ -84,7 +84,7 @@ Primary runtime model:
 ## Reference Diagrams
 
 Canonical, version-controlled Mermaid sources for the v3.8.0 platform live in
-[`docs/diagrams/`](../diagrams/README.md). Two are reproduced below for orientation;
+[`docs/diagrams/`](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/diagrams/README.md). Two are reproduced below for orientation;
 the rest are linked from their domain-specific guides.
 
 ![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
@@ -94,7 +94,7 @@ the rest are linked from their domain-specific guides.
 ![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
 
 > Source: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — also linked from
-> [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) and the `CLAUDE.md` resilience reference.
+> [RESILIENCE_GUIDE.md](Resilience-Guide) and the `CLAUDE.md` resilience reference.
 
 ## Scope and Boundaries
 
@@ -375,7 +375,7 @@ Key capabilities:
   configurations callable from the dashboard.
 
 For full algorithmic detail (factor formulas, weight tuning), see
-[`docs/routing/AUTO-COMBO.md`](../routing/AUTO-COMBO.md).
+[`docs/routing/AUTO-COMBO.md`](Auto-Combo).
 
 ### B. Cloud Agents
 
@@ -392,7 +392,7 @@ endpoints require management authentication.
 - Storage: `cloud_agent_tasks` table
 
 For per-agent provisioning and OAuth specifics, see
-[`docs/frameworks/CLOUD_AGENT.md`](../frameworks/CLOUD_AGENT.md).
+[`docs/frameworks/CLOUD_AGENT.md`](Cloud-Agent).
 
 ### C. Guardrails
 
@@ -408,7 +408,7 @@ downstream callers to retry or branch.
 - HTTP contract: violations surface as `503` with `error.code = "GUARDRAIL_VIOLATION"`
 
 For ruleset authoring and threshold tuning, see
-[`docs/security/GUARDRAILS.md`](../security/GUARDRAILS.md).
+[`docs/security/GUARDRAILS.md`](Guardrails).
 
 ### D. Domain Layer
 
@@ -451,7 +451,7 @@ Public vs management routes are a hard boundary: agent/cooldown APIs and
 provider mutations require management auth (HTTP 401 if missing).
 
 For the full route classification rules, see
-[`docs/architecture/AUTHZ_GUIDE.md`](./AUTHZ_GUIDE.md).
+[`docs/architecture/AUTHZ_GUIDE.md`](Authz-Guide).
 
 ### F. Workflow FSM and Task-Aware Router
 
@@ -488,7 +488,7 @@ the global circuit breaker / connection cooldown / model lockout layers:
 - ChatGPT image cache: `open-sse/services/chatgptImageCache.ts`
 
 For the full stealth playbook and operational guidance, see
-[`docs/security/STEALTH_GUIDE.md`](../security/STEALTH_GUIDE.md).
+[`docs/security/STEALTH_GUIDE.md`](Stealth-Guide).
 
 ### H. Webhooks, Reasoning Cache, Read Cache
 
@@ -496,12 +496,12 @@ For the full stealth playbook and operational guidance, see
   - Dispatcher: `src/lib/webhookDispatcher.ts`
   - Storage: `webhooks` SQLite table (via `src/lib/db/webhooks.ts`)
   - Dashboard: `/dashboard/webhooks` (subscriptions, secrets, retry history)
-  - For event taxonomy and retry semantics, see [`docs/frameworks/WEBHOOKS.md`](../frameworks/WEBHOOKS.md).
+  - For event taxonomy and retry semantics, see [`docs/frameworks/WEBHOOKS.md`](Webhooks).
 - **Reasoning Cache** — replayable reasoning blocks for providers that emit
   thinking tokens (Claude, GLMT, etc.) so consecutive turns can skip re-thinking.
   - DB layer: `src/lib/db/reasoningCache.ts`
   - Service layer: `open-sse/services/reasoningCache.ts`
-  - For replay semantics, see [`docs/routing/REASONING_REPLAY.md`](../routing/REASONING_REPLAY.md).
+  - For replay semantics, see [`docs/routing/REASONING_REPLAY.md`](Reasoning-Replay).
 - **Read Cache** — short-lived response cache keyed by signature and used to
   collapse identical retries from broken upstream SDKs.
   - DB layer: `src/lib/db/readCache.ts`
@@ -931,7 +931,7 @@ All other providers (including custom compatible nodes) use the `DefaultExecutor
 
 > **Note:** The matrix below is a representative sample of the 177 registered providers in
 > OmniRoute v3.8.0. For the canonical and continuously-updated list, refer to
-> [`docs/reference/PROVIDER_REFERENCE.md`](../reference/PROVIDER_REFERENCE.md) (auto-generated) or the source of
+> [`docs/reference/PROVIDER_REFERENCE.md`](Provider-Reference) (auto-generated) or the source of
 > truth at `src/shared/constants/providers.ts` (Zod-validated at load).
 
 | Provider          | Format           | Auth                  | Stream           | Non-Stream | Token Refresh | Usage API          |

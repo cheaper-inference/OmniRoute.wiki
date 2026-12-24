@@ -3,7 +3,7 @@
 
 # OmniRoute Auto-Combo Engine
 
-> **For Users**: Looking for a quick start? See the [Auto-Combo User Guide](../getting-started/AUTO-COMBO-GUIDE.md) for simple explanations and examples.
+> **For Users**: Looking for a quick start? See the [Auto-Combo User Guide](Auto-Combo-Guide) for simple explanations and examples.
 
 > Self-managing model chains with adaptive scoring + zero-config auto-routing
 

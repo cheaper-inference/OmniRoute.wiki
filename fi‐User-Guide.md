@@ -2,7 +2,7 @@
 
 # User Guide (Suomi)
 
-🌐 **Languages:** 🇺🇸 [English](../../../../docs/USER_GUIDE.md) · 🇸🇦 [ar](../../ar/docs/USER_GUIDE.md) · 🇧🇬 [bg](../../bg/docs/USER_GUIDE.md) · 🇧🇩 [bn](../../bn/docs/USER_GUIDE.md) · 🇨🇿 [cs](../../cs/docs/USER_GUIDE.md) · 🇩🇰 [da](../../da/docs/USER_GUIDE.md) · 🇩🇪 [de](../../de/docs/USER_GUIDE.md) · 🇪🇸 [es](../../es/docs/USER_GUIDE.md) · 🇮🇷 [fa](../../fa/docs/USER_GUIDE.md) · 🇫🇮 [fi](../../fi/docs/USER_GUIDE.md) · 🇫🇷 [fr](../../fr/docs/USER_GUIDE.md) · 🇮🇳 [gu](../../gu/docs/USER_GUIDE.md) · 🇮🇱 [he](../../he/docs/USER_GUIDE.md) · 🇮🇳 [hi](../../hi/docs/USER_GUIDE.md) · 🇭🇺 [hu](../../hu/docs/USER_GUIDE.md) · 🇮🇩 [id](../../id/docs/USER_GUIDE.md) · 🇮🇹 [it](../../it/docs/USER_GUIDE.md) · 🇯🇵 [ja](../../ja/docs/USER_GUIDE.md) · 🇰🇷 [ko](../../ko/docs/USER_GUIDE.md) · 🇮🇳 [mr](../../mr/docs/USER_GUIDE.md) · 🇲🇾 [ms](../../ms/docs/USER_GUIDE.md) · 🇳🇱 [nl](../../nl/docs/USER_GUIDE.md) · 🇳🇴 [no](../../no/docs/USER_GUIDE.md) · 🇵🇭 [phi](../../phi/docs/USER_GUIDE.md) · 🇵🇱 [pl](../../pl/docs/USER_GUIDE.md) · 🇵🇹 [pt](../../pt/docs/USER_GUIDE.md) · 🇧🇷 [pt-BR](../../pt-BR/docs/USER_GUIDE.md) · 🇷🇴 [ro](../../ro/docs/USER_GUIDE.md) · 🇷🇺 [ru](../../ru/docs/USER_GUIDE.md) · 🇸🇰 [sk](../../sk/docs/USER_GUIDE.md) · 🇸🇪 [sv](../../sv/docs/USER_GUIDE.md) · 🇰🇪 [sw](../../sw/docs/USER_GUIDE.md) · 🇮🇳 [ta](../../ta/docs/USER_GUIDE.md) · 🇮🇳 [te](../../te/docs/USER_GUIDE.md) · 🇹🇭 [th](../../th/docs/USER_GUIDE.md) · 🇹🇷 [tr](../../tr/docs/USER_GUIDE.md) · 🇺🇦 [uk-UA](../../uk-UA/docs/USER_GUIDE.md) · 🇵🇰 [ur](../../ur/docs/USER_GUIDE.md) · 🇻🇳 [vi](../../vi/docs/USER_GUIDE.md) · 🇨🇳 [zh-CN](../../zh-CN/docs/USER_GUIDE.md)
+🌐 **Languages:** 🇺🇸 [English](fi‐User-Guide) · 🇸🇦 [ar](fi‐User-Guide) · 🇧🇬 [bg](fi‐User-Guide) · 🇧🇩 [bn](fi‐User-Guide) · 🇨🇿 [cs](fi‐User-Guide) · 🇩🇰 [da](fi‐User-Guide) · 🇩🇪 [de](fi‐User-Guide) · 🇪🇸 [es](fi‐User-Guide) · 🇮🇷 [fa](fi‐User-Guide) · 🇫🇮 [fi](fi‐User-Guide) · 🇫🇷 [fr](fi‐User-Guide) · 🇮🇳 [gu](fi‐User-Guide) · 🇮🇱 [he](fi‐User-Guide) · 🇮🇳 [hi](fi‐User-Guide) · 🇭🇺 [hu](fi‐User-Guide) · 🇮🇩 [id](fi‐User-Guide) · 🇮🇹 [it](fi‐User-Guide) · 🇯🇵 [ja](fi‐User-Guide) · 🇰🇷 [ko](fi‐User-Guide) · 🇮🇳 [mr](fi‐User-Guide) · 🇲🇾 [ms](fi‐User-Guide) · 🇳🇱 [nl](fi‐User-Guide) · 🇳🇴 [no](fi‐User-Guide) · 🇵🇭 [phi](fi‐User-Guide) · 🇵🇱 [pl](fi‐User-Guide) · 🇵🇹 [pt](fi‐User-Guide) · 🇧🇷 [pt-BR](fi‐User-Guide) · 🇷🇴 [ro](fi‐User-Guide) · 🇷🇺 [ru](fi‐User-Guide) · 🇸🇰 [sk](fi‐User-Guide) · 🇸🇪 [sv](fi‐User-Guide) · 🇰🇪 [sw](fi‐User-Guide) · 🇮🇳 [ta](fi‐User-Guide) · 🇮🇳 [te](fi‐User-Guide) · 🇹🇭 [th](fi‐User-Guide) · 🇹🇷 [tr](fi‐User-Guide) · 🇺🇦 [uk-UA](fi‐User-Guide) · 🇵🇰 [ur](fi‐User-Guide) · 🇻🇳 [vi](fi‐User-Guide) · 🇨🇳 [zh-CN](fi‐User-Guide)
 
 ---
 
@@ -547,7 +547,7 @@ post_install() {
 | `PROMPT_CACHE_MAX_SIZE`                 | `50`                                 | Max prompt cache entries                                                                                  |
 | `SEMANTIC_CACHE_MAX_SIZE`               | `100`                                | Max semantic cache entries                                                                                |
 
-For the full environment variable reference, see the [README](../README.md).
+For the full environment variable reference, see the [README](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/fi/docs/README.md).
 
 ---
 
@@ -965,4 +965,4 @@ Output → `electron/dist-electron/`
 | `OMNIROUTE_PORT`      | `20128` | Server port                      |
 | `OMNIROUTE_MEMORY_MB` | `512`   | Node.js heap limit (64–16384 MB) |
 
-📖 Full documentation: [`electron/README.md`](../electron/README.md)
+📖 Full documentation: [`electron/README.md`](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/fi/docs/electron/README.md)

@@ -6,7 +6,7 @@
 > **Source of truth:** `src/lib/agentSkills/` (catalog, generator, parsers) + `skills/` directory (SKILL.md files)
 > **Last updated:** 2026-05-28 — v3.8.6
 
-Agent Skills are structured SKILL.md files that teach external agents, MCP clients, and A2A orchestrators how to use OmniRoute's REST API and CLI. Unlike [Omni Skills](./SKILLS.md) (which are LLM tool definitions executed inside OmniRoute), Agent Skills are a *documentation catalog* — static markdown that can be fed directly into agent context.
+Agent Skills are structured SKILL.md files that teach external agents, MCP clients, and A2A orchestrators how to use OmniRoute's REST API and CLI. Unlike [Omni Skills](Skills) (which are LLM tool definitions executed inside OmniRoute), Agent Skills are a *documentation catalog* — static markdown that can be fed directly into agent context.
 
 ---
 
@@ -112,7 +112,7 @@ Three MCP tools are registered under scope `read:catalog`:
 | `omniroute_agent_skills_get` | Get metadata + SKILL.md for one skill by `id` |
 | `omniroute_agent_skills_coverage` | Coverage stats (API/CLI have/total) |
 
-See [MCP-SERVER.md](./MCP-SERVER.md) for scope wiring and authentication.
+See [MCP-SERVER.md](MCP-Server) for scope wiring and authentication.
 
 ---
 
@@ -131,7 +131,7 @@ The A2A skill `list-capabilities` returns the full 42-skill catalog as a markdow
 }
 ```
 
-See [A2A-SERVER.md](./A2A-SERVER.md) for protocol details.
+See [A2A-SERVER.md](A2A-Server) for protocol details.
 
 ---
 
@@ -291,8 +291,8 @@ curl "http://localhost:20128/api/agent-skills/coverage"
 
 ## Related
 
-- [SKILLS.md](./SKILLS.md) — Omni Skills framework (LLM tool injection + marketplace)
-- [MCP-SERVER.md](./MCP-SERVER.md) — MCP tool catalog (`omniroute_agent_skills_*` tools)
-- [A2A-SERVER.md](./A2A-SERVER.md) — A2A protocol (`list-capabilities` skill)
+- [SKILLS.md](Skills) — Omni Skills framework (LLM tool injection + marketplace)
+- [MCP-SERVER.md](MCP-Server) — MCP tool catalog (`omniroute_agent_skills_*` tools)
+- [A2A-SERVER.md](A2A-Server) — A2A protocol (`list-capabilities` skill)
 - `src/lib/agentSkills/` — catalog, generator, parsers
 - `skills/` — generated SKILL.md files (42 entries)

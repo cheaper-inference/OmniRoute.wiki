@@ -420,8 +420,8 @@ GET /api/usage/analytics?groupBy=apiKey
 
 ## See Also
 
-- [DATABASE_GUIDE.md](../ops/DATABASE_GUIDE.md) — Schema for usage tables
-- [ENVIRONMENT.md](../reference/ENVIRONMENT.md#18-pricing-sync) — pricing sync env vars
-- [AUTO-COMBO.md](../routing/AUTO-COMBO.md) — How `auto/fast`, `auto/cheap` reduce cost
-- [API_REFERENCE.md](../reference/API_REFERENCE.md) — Full `/api/usage/*` reference
+- [DATABASE_GUIDE.md](Database-Guide) — Schema for usage tables
+- [ENVIRONMENT.md](Environment#18-pricing-sync) — pricing sync env vars
+- [AUTO-COMBO.md](Auto-Combo) — How `auto/fast`, `auto/cheap` reduce cost
+- [API_REFERENCE.md](API-Reference) — Full `/api/usage/*` reference
 - Source: `open-sse/services/usage.ts`, `src/lib/usageAnalytics.ts`, `src/lib/db/usage*.ts`

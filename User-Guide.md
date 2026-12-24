@@ -3,7 +3,7 @@
 
 # User Guide
 
-🌐 **Languages:** 🇺🇸 [English](./USER_GUIDE.md) | 🇧🇷 [Português (Brasil)](../i18n/pt-BR/docs/guides/USER_GUIDE.md) | 🇪🇸 [Español](../i18n/es/docs/guides/USER_GUIDE.md) | 🇫🇷 [Français](../i18n/fr/docs/guides/USER_GUIDE.md) | 🇮🇹 [Italiano](../i18n/it/docs/guides/USER_GUIDE.md) | 🇷🇺 [Русский](../i18n/ru/docs/guides/USER_GUIDE.md) | 🇨🇳 [中文 (简体)](../i18n/zh-CN/docs/guides/USER_GUIDE.md) | 🇩🇪 [Deutsch](../i18n/de/docs/guides/USER_GUIDE.md) | 🇮🇳 [हिन्दी](../i18n/in/docs/guides/USER_GUIDE.md) | 🇹🇭 [ไทย](../i18n/th/docs/guides/USER_GUIDE.md) | 🇺🇦 [Українська](../i18n/uk-UA/docs/guides/USER_GUIDE.md) | 🇸🇦 [العربية](../i18n/ar/docs/guides/USER_GUIDE.md) | 🇯🇵 [日本語](../i18n/ja/docs/guides/USER_GUIDE.md) | 🇻🇳 [Tiếng Việt](../i18n/vi/docs/guides/USER_GUIDE.md) | 🇧🇬 [Български](../i18n/bg/docs/guides/USER_GUIDE.md) | 🇩🇰 [Dansk](../i18n/da/docs/guides/USER_GUIDE.md) | 🇫🇮 [Suomi](../i18n/fi/docs/guides/USER_GUIDE.md) | 🇮🇱 [עברית](../i18n/he/docs/guides/USER_GUIDE.md) | 🇭🇺 [Magyar](../i18n/hu/docs/guides/USER_GUIDE.md) | 🇮🇩 [Bahasa Indonesia](../i18n/id/docs/guides/USER_GUIDE.md) | 🇰🇷 [한국어](../i18n/ko/docs/guides/USER_GUIDE.md) | 🇲🇾 [Bahasa Melayu](../i18n/ms/docs/guides/USER_GUIDE.md) | 🇳🇱 [Nederlands](../i18n/nl/docs/guides/USER_GUIDE.md) | 🇳🇴 [Norsk](../i18n/no/docs/guides/USER_GUIDE.md) | 🇵🇹 [Português (Portugal)](../i18n/pt/docs/guides/USER_GUIDE.md) | 🇷🇴 [Română](../i18n/ro/docs/guides/USER_GUIDE.md) | 🇵🇱 [Polski](../i18n/pl/docs/guides/USER_GUIDE.md) | 🇸🇰 [Slovenčina](../i18n/sk/docs/guides/USER_GUIDE.md) | 🇸🇪 [Svenska](../i18n/sv/docs/guides/USER_GUIDE.md) | 🇵🇭 [Filipino](../i18n/phi/docs/guides/USER_GUIDE.md) | 🇨🇿 [Čeština](../i18n/cs/docs/guides/USER_GUIDE.md)
+🌐 **Languages:** 🇺🇸 [English](User-Guide) | 🇧🇷 [Português (Brasil)](User-Guide) | 🇪🇸 [Español](User-Guide) | 🇫🇷 [Français](User-Guide) | 🇮🇹 [Italiano](User-Guide) | 🇷🇺 [Русский](User-Guide) | 🇨🇳 [中文 (简体)](User-Guide) | 🇩🇪 [Deutsch](User-Guide) | 🇮🇳 [हिन्दी](User-Guide) | 🇹🇭 [ไทย](User-Guide) | 🇺🇦 [Українська](User-Guide) | 🇸🇦 [العربية](User-Guide) | 🇯🇵 [日本語](User-Guide) | 🇻🇳 [Tiếng Việt](User-Guide) | 🇧🇬 [Български](User-Guide) | 🇩🇰 [Dansk](User-Guide) | 🇫🇮 [Suomi](User-Guide) | 🇮🇱 [עברית](User-Guide) | 🇭🇺 [Magyar](User-Guide) | 🇮🇩 [Bahasa Indonesia](User-Guide) | 🇰🇷 [한국어](User-Guide) | 🇲🇾 [Bahasa Melayu](User-Guide) | 🇳🇱 [Nederlands](User-Guide) | 🇳🇴 [Norsk](User-Guide) | 🇵🇹 [Português (Portugal)](User-Guide) | 🇷🇴 [Română](User-Guide) | 🇵🇱 [Polski](User-Guide) | 🇸🇰 [Slovenčina](User-Guide) | 🇸🇪 [Svenska](User-Guide) | 🇵🇭 [Filipino](User-Guide) | 🇨🇿 [Čeština](User-Guide)
 
 Complete guide for configuring providers, creating combos, integrating CLI tools, and deploying OmniRoute.
 
@@ -568,7 +568,7 @@ post_install() {
 | `PROMPT_CACHE_MAX_SIZE`                 | `50`                                 | Max prompt cache entries                                                                                  |
 | `SEMANTIC_CACHE_MAX_SIZE`               | `100`                                | Max semantic cache entries                                                                                |
 
-For the full environment variable reference, see the [README](../README.md).
+For the full environment variable reference, see the [README](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/README.md).
 
 ---
 
@@ -754,7 +754,7 @@ Configure via **Dashboard → Settings → Routing**. The dashboard exposes the 
 | **Least Used**                 | Routes to the account with the oldest `lastUsedAt` timestamp, distributing traffic evenly        |
 | **Cost Optimized**             | Routes to the account with the lowest priority value, optimizing for lowest-cost providers       |
 
-**Advanced combo and auto strategies** (configurable per combo or via `auto/*` prefixes — see [AUTO-COMBO.md](../routing/AUTO-COMBO.md)):
+**Advanced combo and auto strategies** (configurable per combo or via `auto/*` prefixes — see [AUTO-COMBO.md](Auto-Combo)):
 
 - `priority` — strict order, never round-robins
 - `weighted` — proportional traffic split by per-model weights
@@ -1038,7 +1038,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
   }'
 ```
 
-The auto-router is fully described in [AUTO-COMBO.md](../routing/AUTO-COMBO.md) — including how to tune scoring weights, blacklist providers, and inspect routing decisions in **Dashboard → Auto Combo**.
+The auto-router is fully described in [AUTO-COMBO.md](Auto-Combo) — including how to tune scoring weights, blacklist providers, and inspect routing decisions in **Dashboard → Auto Combo**.
 
 ---
 
@@ -1073,7 +1073,7 @@ Use the SSE URL `http://localhost:20128/api/mcp/sse` and a Bearer API key genera
 
 ### Scopes
 
-MCP tools are grouped into 10 scopes: `analytics`, `auth`, `billing`, `combos`, `health`, `keys`, `memory`, `models`, `providers`, `system`. Each Bearer key can be limited to specific scopes — see [MCP-SERVER.md](../frameworks/MCP-SERVER.md) for the full tool catalog and [A2A-SERVER.md](../frameworks/A2A-SERVER.md) for the JSON-RPC schema.
+MCP tools are grouped into 10 scopes: `analytics`, `auth`, `billing`, `combos`, `health`, `keys`, `memory`, `models`, `providers`, `system`. Each Bearer key can be limited to specific scopes — see [MCP-SERVER.md](MCP-Server) for the full tool catalog and [A2A-SERVER.md](A2A-Server) for the JSON-RPC schema.
 
 ---
 
@@ -1085,7 +1085,7 @@ OmniRoute exposes an extensible **skill framework** (`src/lib/skills/`) so agent
 - **Per-key scopes** — Restrict which API keys can invoke which skills
 - **Custom skills** — Drop a TypeScript file in `src/lib/a2a/skills/`, register it, and it becomes immediately invocable over A2A
 
-Full reference: [SKILLS.md](../frameworks/SKILLS.md).
+Full reference: [SKILLS.md](Skills).
 
 ---
 
@@ -1098,7 +1098,7 @@ OmniRoute persists **long-term conversational memory** with hybrid retrieval:
 - **Automatic fact extraction** — entities, preferences, and decisions are summarized after each session and stored in the `memory_facts` table
 - Memories are scoped per API key and per session
 
-Manage memories in **Dashboard → Memory** (search, edit, export, purge). The HTTP surface (`/api/memory/*`) lets agents push and query facts programmatically — see [MEMORY.md](../frameworks/MEMORY.md).
+Manage memories in **Dashboard → Memory** (search, edit, export, purge). The HTTP surface (`/api/memory/*`) lets agents push and query facts programmatically — see [MEMORY.md](Memory).
 
 ---
 
@@ -1111,7 +1111,7 @@ Subscribe to OmniRoute events for real-time monitoring and automation.
 - Every payload includes `X-OmniRoute-Signature` (HMAC-SHA256) for verification
 - Retries: 3 attempts with exponential backoff, then dead-letter queue
 
-Full schema in [WEBHOOKS.md](../frameworks/WEBHOOKS.md).
+Full schema in [WEBHOOKS.md](Webhooks).
 
 ---
 
@@ -1123,7 +1123,7 @@ OmniRoute integrates with cloud coding agents (**OpenAI Codex Cloud**, **Devin**
 - Track status, logs, and artifacts per task
 - Bring-your-own API key per provider — credentials never leave the OmniRoute instance
 
-Full reference: [CLOUD_AGENT.md](../frameworks/CLOUD_AGENT.md).
+Full reference: [CLOUD_AGENT.md](Cloud-Agent).
 
 ---
 
@@ -1156,7 +1156,7 @@ curl -X POST http://localhost:20128/api/keys -H "Authorization: Bearer $OMNIROUT
   -d '{ "name": "ci-bot", "scopes": ["chat"] }'
 ```
 
-See [API_REFERENCE.md](../reference/API_REFERENCE.md) for the full endpoint catalog and request/response schemas.
+See [API_REFERENCE.md](API-Reference) for the full endpoint catalog and request/response schemas.
 
 ---
 
@@ -1239,4 +1239,4 @@ Output → `electron/dist-electron/`
 | `OMNIROUTE_PORT`      | `20128` | Server port                      |
 | `OMNIROUTE_MEMORY_MB` | `512`   | Node.js heap limit (64–16384 MB) |
 
-📖 Full documentation: [`electron/README.md`](../../electron/README.md)
+📖 Full documentation: [`electron/README.md`](https://github.com/cheaper-inference/OmniRoute/blob/main/electron/README.md)

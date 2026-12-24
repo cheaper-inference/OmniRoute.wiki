@@ -342,7 +342,7 @@ A `"use client"` React page that:
 
 Cloud Agents can be exposed as A2A skills by registering an A2A skill that delegates
 its `tasks/send` handler to `getAgent(...).createTask(...)` and translates A2A task
-status events to the JSON-RPC 2.0 protocol. See [A2A-SERVER.md](./A2A-SERVER.md).
+status events to the JSON-RPC 2.0 protocol. See [A2A-SERVER.md](A2A-Server).
 
 ## Adding a New Cloud Agent
 
@@ -370,10 +370,10 @@ No Cloud-Agent-specific env vars exist today — every secret lives in the
 
 ## See Also
 
-- [A2A-SERVER.md](./A2A-SERVER.md)
-- [API_REFERENCE.md](../reference/API_REFERENCE.md)
-- [SKILLS.md](./SKILLS.md)
-- [MEMORY.md](./MEMORY.md)
+- [A2A-SERVER.md](A2A-Server)
+- [API_REFERENCE.md](API-Reference)
+- [SKILLS.md](Skills)
+- [MEMORY.md](Memory)
 - Source: `src/lib/cloudAgent/`
 - Routes: `src/app/api/v1/agents/tasks/`, `src/app/api/cloud/`
 - Dashboard: `src/app/(dashboard)/dashboard/cloud-agents/page.tsx`

@@ -73,7 +73,7 @@ skipped and reported by `/api/context/rtk/filters` diagnostics. Invalid built-in
 
 ## Filter DSL
 
-Filters use the JSON schema described in [Compression Rules Format](./COMPRESSION_RULES_FORMAT.md).
+Filters use the JSON schema described in [Compression Rules Format](Compression-Rules-Format).
 The runtime applies these stages in order:
 
 ```txt
@@ -595,7 +595,7 @@ if (!result.passed) {
 
 ## See Also
 
-- [COMPRESSION_GUIDE.md](./COMPRESSION_GUIDE.md) — Full compression pipeline overview
-- [COMPRESSION_ENGINES.md](./COMPRESSION_ENGINES.md) — Engine registry and built-in engines
-- [EXTENDING_COMPRESSION.md](./EXTENDING_COMPRESSION.md) — Custom engines, language packs, stacked pipelines
+- [COMPRESSION_GUIDE.md](Compression-Guide) — Full compression pipeline overview
+- [COMPRESSION_ENGINES.md](Compression-Engines) — Engine registry and built-in engines
+- [EXTENDING_COMPRESSION.md](Extending-Compression) — Custom engines, language packs, stacked pipelines
 - Source: `open-sse/services/compression/engines/rtk/` (63 files, ~70KB)

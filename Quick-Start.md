@@ -100,10 +100,10 @@ You should see your connected models listed.
 
 ## What's Next?
 
-- **[Auto-Combo Guide](./AUTO-COMBO-GUIDE.md)** — Let OmniRoute pick the best AI for you
-- **[Providers Guide](./PROVIDERS-GUIDE.md)** — Connect more providers (free and paid)
-- **[Free Tiers Guide](./FREE-TIERS-GUIDE.md)** — Get free AI with no credit card
-- **[Troubleshooting](./TROUBLESHOOTING.md)** — Fix common issues
+- **[Auto-Combo Guide](Auto-Combo-Guide)** — Let OmniRoute pick the best AI for you
+- **[Providers Guide](Providers-Guide)** — Connect more providers (free and paid)
+- **[Free Tiers Guide](Free-Tiers-Guide)** — Get free AI with no credit card
+- **[Troubleshooting](Troubleshooting)** — Fix common issues
 
 ---
 
@@ -115,24 +115,24 @@ You should see your connected models listed.
 
 ### "What is `auto`?"
 
-`auto` tells OmniRoute to automatically pick the best provider for each request. It considers speed, cost, quality, and availability. See the [Auto-Combo Guide](./AUTO-COMBO-GUIDE.md) for details.
+`auto` tells OmniRoute to automatically pick the best provider for each request. It considers speed, cost, quality, and availability. See the [Auto-Combo Guide](Auto-Combo-Guide) for details.
 
 ### "How much does it cost?"
 
-OmniRoute itself is **free and open-source**. You only pay for the providers you use. Many providers have free tiers — see the [Free Tiers Guide](./FREE-TIERS-GUIDE.md).
+OmniRoute itself is **free and open-source**. You only pay for the providers you use. Many providers have free tiers — see the [Free Tiers Guide](Free-Tiers-Guide).
 
 ### "Can I use it with Claude Code / Cursor / Copilot?"
 
-**Yes!** OmniRoute works with any tool that supports OpenAI format. Just set the base URL to `http://localhost:20128/v1`. See the [CLI Tools Guide](../reference/CLI-TOOLS.md) for specific setup instructions.
+**Yes!** OmniRoute works with any tool that supports OpenAI format. Just set the base URL to `http://localhost:20128/v1`. See the [CLI Tools Guide](CLI-Tools) for specific setup instructions.
 
 ### "What if a provider goes down?"
 
-OmniRoute automatically skips failed providers and tries the next one. You don't need to do anything. See the [Auto-Combo Guide](./AUTO-COMBO-GUIDE.md) for details.
+OmniRoute automatically skips failed providers and tries the next one. You don't need to do anything. See the [Auto-Combo Guide](Auto-Combo-Guide) for details.
 
 ---
 
 ## Need Help?
 
-- **[Troubleshooting](./TROUBLESHOOTING.md)** — Common issues and fixes
+- **[Troubleshooting](Troubleshooting)** — Common issues and fixes
 - **[Discord](https://discord.gg/hmexnhgE)** — Community support
 - **[GitHub Issues](https://github.com/diegosouzapw/OmniRoute/issues)** — Report bugs

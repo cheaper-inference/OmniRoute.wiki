@@ -117,7 +117,7 @@ Lists active lockouts with: provider, connection, model, reason, expiresAt. Oper
 
 ## Other Resilience Features
 
-- **14 routing strategies** (priority, weighted, round-robin, context-relay, fill-first, p2c, random, least-used, cost-optimized, reset-aware, strict-random, auto, lkgp, context-optimized) — see [AUTO-COMBO.md](../routing/AUTO-COMBO.md).
+- **14 routing strategies** (priority, weighted, round-robin, context-relay, fill-first, p2c, random, least-used, cost-optimized, reset-aware, strict-random, auto, lkgp, context-optimized) — see [AUTO-COMBO.md](Auto-Combo).
 - **Reset-aware routing** (v3.8.0) — prioritizes connections by quota reset time.
 - **Background mode degradation** — Responses API `background: true` degraded to sync with warning.
 - **Dynamic tool limit detection** — backs off providers when tool count limits hit.
@@ -137,7 +137,7 @@ Lists active lockouts with: provider, connection, model, reason, expiresAt. Oper
 
 ## TLS Fingerprinting & Stealth
 
-Provider-specific stealth (JA3/JA4, CCH, obfuscation) is separately documented — see [STEALTH_GUIDE.md](../security/STEALTH_GUIDE.md).
+Provider-specific stealth (JA3/JA4, CCH, obfuscation) is separately documented — see [STEALTH_GUIDE.md](Stealth-Guide).
 
 ---
 
@@ -159,6 +159,6 @@ Orquestrados por `.github/workflows/nightly-resilience.yml` (cron + dispatch). N
 
 ## See Also
 
-- [Architecture Guide](./ARCHITECTURE.md) — System architecture and internals
-- [User Guide](../guides/USER_GUIDE.md) — Providers, combos, CLI integration
-- [Auto-Combo Engine](../routing/AUTO-COMBO.md) — 6-factor scoring, mode packs
+- [Architecture Guide](Architecture) — System architecture and internals
+- [User Guide](User-Guide) — Providers, combos, CLI integration
+- [Auto-Combo Engine](Auto-Combo) — 6-factor scoring, mode packs

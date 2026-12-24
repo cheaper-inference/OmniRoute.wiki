@@ -13,7 +13,7 @@ ban detection. Built-in keywords always apply.").
 This page documents the built-in list, the detection flow, its scope, how to add
 custom keywords safely, and how to recover a flagged connection. The terminal
 state itself is part of the resilience model — see
-[RESILIENCE_GUIDE](../architecture/RESILIENCE_GUIDE.md) ("Terminal states").
+[RESILIENCE_GUIDE](Resilience-Guide) ("Terminal states").
 
 **Source of truth:** `open-sse/services/accountFallback.ts`
 (`ACCOUNT_DEACTIVATED_SIGNALS`, `getMergedBannedSignals()`, `isAccountDeactivated()`).
@@ -122,7 +122,7 @@ own). An operator must clear them explicitly:
 
 There is no separate "clear ban flag" button — recovery is re-test, re-auth, or
 re-enable, matching the general terminal-state rule in
-[RESILIENCE_GUIDE](../architecture/RESILIENCE_GUIDE.md).
+[RESILIENCE_GUIDE](Resilience-Guide).
 
 ## Source files
 

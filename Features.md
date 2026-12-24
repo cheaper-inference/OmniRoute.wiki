@@ -3,7 +3,7 @@
 
 # OmniRoute — Dashboard Features Gallery
 
-🌐 **Main README translations:** 🇺🇸 [English](../README.md) | 🇧🇷 [Português (Brasil)](../i18n/pt-BR/README.md) | 🇪🇸 [Español](../i18n/es/README.md) | 🇫🇷 [Français](../i18n/fr/README.md) | 🇮🇹 [Italiano](../i18n/it/README.md) | 🇷🇺 [Русский](../i18n/ru/README.md) | 🇨🇳 [中文 (简体)](../i18n/zh-CN/README.md) | 🇩🇪 [Deutsch](../i18n/de/README.md) | 🇮🇳 [हिन्दी](../i18n/in/README.md) | 🇹🇭 [ไทย](../i18n/th/README.md) | 🇺🇦 [Українська](../i18n/uk-UA/README.md) | 🇸🇦 [العربية](../i18n/ar/README.md) | 🇯🇵 [日本語](../i18n/ja/README.md) | 🇻🇳 [Tiếng Việt](../i18n/vi/README.md) | 🇧🇬 [Български](../i18n/bg/README.md) | 🇩🇰 [Dansk](../i18n/da/README.md) | 🇫🇮 [Suomi](../i18n/fi/README.md) | 🇮🇱 [עברית](../i18n/he/README.md) | 🇭🇺 [Magyar](../i18n/hu/README.md) | 🇮🇩 [Bahasa Indonesia](../i18n/id/README.md) | 🇰🇷 [한국어](../i18n/ko/README.md) | 🇲🇾 [Bahasa Melayu](../i18n/ms/README.md) | 🇳🇱 [Nederlands](../i18n/nl/README.md) | 🇳🇴 [Norsk](../i18n/no/README.md) | 🇵🇹 [Português (Portugal)](../i18n/pt/README.md) | 🇷🇴 [Română](../i18n/ro/README.md) | 🇵🇱 [Polski](../i18n/pl/README.md) | 🇸🇰 [Slovenčina](../i18n/sk/README.md) | 🇸🇪 [Svenska](../i18n/sv/README.md) | 🇵🇭 [Filipino](../i18n/phi/README.md) | 🇨🇿 [Čeština](../i18n/cs/README.md)
+🌐 **Main README translations:** 🇺🇸 [English](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/README.md) | 🇧🇷 [Português (Brasil)](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/pt-BR/README.md) | 🇪🇸 [Español](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/es/README.md) | 🇫🇷 [Français](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/fr/README.md) | 🇮🇹 [Italiano](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/it/README.md) | 🇷🇺 [Русский](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/ru/README.md) | 🇨🇳 [中文 (简体)](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/zh-CN/README.md) | 🇩🇪 [Deutsch](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/de/README.md) | 🇮🇳 [हिन्दी](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/in/README.md) | 🇹🇭 [ไทย](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/th/README.md) | 🇺🇦 [Українська](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/uk-UA/README.md) | 🇸🇦 [العربية](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/ar/README.md) | 🇯🇵 [日本語](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/ja/README.md) | 🇻🇳 [Tiếng Việt](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/vi/README.md) | 🇧🇬 [Български](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/bg/README.md) | 🇩🇰 [Dansk](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/da/README.md) | 🇫🇮 [Suomi](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/fi/README.md) | 🇮🇱 [עברית](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/he/README.md) | 🇭🇺 [Magyar](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/hu/README.md) | 🇮🇩 [Bahasa Indonesia](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/id/README.md) | 🇰🇷 [한국어](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/ko/README.md) | 🇲🇾 [Bahasa Melayu](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/ms/README.md) | 🇳🇱 [Nederlands](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/nl/README.md) | 🇳🇴 [Norsk](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/no/README.md) | 🇵🇹 [Português (Portugal)](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/pt/README.md) | 🇷🇴 [Română](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/ro/README.md) | 🇵🇱 [Polski](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/pl/README.md) | 🇸🇰 [Slovenčina](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/sk/README.md) | 🇸🇪 [Svenska](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/sv/README.md) | 🇵🇭 [Filipino](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/phi/README.md) | 🇨🇿 [Čeština](https://github.com/cheaper-inference/OmniRoute/blob/main/docs/i18n/cs/README.md)
 
 Visual guide to every section of the OmniRoute dashboard.
 
@@ -42,7 +42,7 @@ The v3.7.x → v3.8.0 cycle added zero-config auto routing, new providers, OAuth
 - 🤝 **GitLab Duo OAuth provider** — login with GitLab credentials
 - 🧠 **Reasoning Replay Cache** — hybrid in-memory + SQLite persistence of reasoning traces
 
-📚 **Related docs:** [Skills Framework](../frameworks/SKILLS.md) · [Memory System](../frameworks/MEMORY.md) · [Cloud Agents](../frameworks/CLOUD_AGENT.md) · [Webhooks](../frameworks/WEBHOOKS.md) · [Reasoning Replay Cache](../routing/REASONING_REPLAY.md)
+📚 **Related docs:** [Skills Framework](Skills) · [Memory System](Memory) · [Cloud Agents](Cloud-Agent) · [Webhooks](Webhooks) · [Reasoning Replay Cache](Reasoning-Replay)
 
 ---
 
@@ -153,7 +153,7 @@ Configurable via combo-level or global settings:
 - **Max Messages For Summary** — How much recent history to condense
 - **Summary Model** — Optional override model for generating the handoff summary
 
-Currently supports Codex account rotation. See [Context Relay documentation](../architecture/ARCHITECTURE.md).
+Currently supports Codex account rotation. See [Context Relay documentation](Architecture).
 
 ---
 
@@ -166,8 +166,8 @@ Context & Cache now exposes dedicated pages for Caveman, RTK, and Compression Co
 - **Compression Combos** — named pipelines such as `rtk -> caveman` assigned to routing combos; the default stacked math reaches `~89%` average and `78-95%` eligible-context savings when both engines apply
 - **Raw-output recovery** — optional redacted RTK raw-output pointers for debugging compressed failures
 
-See [Compression Guide](../compression/COMPRESSION_GUIDE.md), [RTK Compression](../compression/RTK_COMPRESSION.md), and
-[Compression Engines](../compression/COMPRESSION_ENGINES.md).
+See [Compression Guide](Compression-Guide), [RTK Compression](RTK-Compression), and
+[Compression Engines](Compression-Engines).
 
 ---
 
@@ -268,7 +268,7 @@ Key features:
 - Hardened Electron build packaging — symlinked `node_modules` in the standalone bundle is detected and rejected before packaging, preventing runtime dependency on the build machine (v2.5.5+)
 - **Graceful shutdown** — Electron `before-quit` shuts down Next.js cleanly, preventing SQLite WAL database locks (v3.6.2+)
 
-📖 See [`electron/README.md`](../../electron/README.md) for full documentation.
+📖 See [`electron/README.md`](https://github.com/cheaper-inference/OmniRoute/blob/main/electron/README.md) for full documentation.
 
 ---
 

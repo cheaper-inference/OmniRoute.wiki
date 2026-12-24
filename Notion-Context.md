@@ -95,7 +95,7 @@ The read tools require `read:notion` and the write tool requires `write:notion`.
 Scopes are enforced by `withScopeEnforcement()` in
 `open-sse/mcp-server/server.ts` only when `OMNIROUTE_MCP_ENFORCE_SCOPES=true`; the
 caller's allowed scopes come from `OMNIROUTE_MCP_SCOPES` (comma-separated) or the
-authenticated API key's scope context. See [MCP-SERVER.md](./MCP-SERVER.md) for the
+authenticated API key's scope context. See [MCP-SERVER.md](MCP-Server) for the
 full scope model.
 
 ## Endpoints
@@ -122,7 +122,7 @@ full scope model.
 
 ## Related
 
-- [MCP Server](./MCP-SERVER.md) — transports, scope enforcement, full tool inventory.
-- [Obsidian Context Source](./OBSIDIAN_CONTEXT.md) — the other built-in context source.
-- [Memory System](./MEMORY.md) — persistent conversational memory (complementary
+- [MCP Server](MCP-Server) — transports, scope enforcement, full tool inventory.
+- [Obsidian Context Source](Obsidian-Context) — the other built-in context source.
+- [Memory System](Memory) — persistent conversational memory (complementary
   context layer, injected automatically rather than tool-fetched).
